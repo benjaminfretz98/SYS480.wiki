@@ -1,0 +1,1 @@
+This is going to be my weekly reflections page for Advanced Topics in Networking
