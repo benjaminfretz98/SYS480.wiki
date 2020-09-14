@@ -1,4 +1,3 @@
----
 # Milestone 1
 ---
 ## Accessing the IPMI
@@ -16,4 +15,8 @@
 ##### Once successfully logged in, navigate to the "Virtual Media" tab in the horizontal options menu.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/virtual%20media.JPG)
 ##### Select the option "CD-ROM Image". In the section with 4 entry boxes, fill in the necessary host, path, user, and password to enable the mounting of the newer version of ESXi.
-![](https://github.com/benjaminfretz98/SYS480/blob/master/cd-rom.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/480-SHAREE.JPG)
+
+##### If all the information you entered is correct, when you press 'Mount', it will ask for a confirmation. If successful, there should be a mounted iso file on Device 1, and 'Mount' will be grayed out.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/mount.JPG)
+ 
