@@ -2,7 +2,7 @@
 ---
 ### `Accessing the IPMI`
 ##### Either through RDP, VPN, or physical presence, gain access to Champlain's network.
-##### I live at Saint Paul Street, therefore I can access the IPMI through my desktop's web browser at 
+##### I live at Saint Paul Street, therefore I can access the IPMI through my desktop's web browser at:
 ##### https://super-ipmi4.cyber.local/
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/super-ipmi-login.JPG) 
 ##### Login using the provided username and password.
@@ -20,5 +20,9 @@
 
 ---
 ### `Install ESXi 6.7x`
-##### To initiate the installation of EXSi 6.7x, navigate to 'Remote Control' in the horizontal options menu, then select 'iKVM/HTML5'
+##### To initiate the installation of EXSi 6.7x, navigate to 'Remote Control' in the horizontal options menu, then select 'iKVM/HTML5'.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/remote.JPG)
+##### Selecting 'iKVM/HTML5' will open a new window in which you can remotely control the EXSi server and access its CLI.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/virt.JPG)
+##### Select 'Power Control' then 'Set Power Reset' in the horizontal menu bar at the top of the window.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/reset.JPG)
