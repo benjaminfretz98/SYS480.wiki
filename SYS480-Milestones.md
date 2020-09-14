@@ -24,5 +24,9 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/remote.JPG)
 ##### Selecting 'iKVM/HTML5' will open a new window in which you can remotely control the EXSi server and access its CLI.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/virt.JPG)
-##### Select 'Power Control' then 'Set Power Reset' in the horizontal menu bar at the top of the window.
+##### Reboot the server by selecting 'Power Control' then 'Set Power Reset' in the horizontal menu bar at the top of the window. Additionally, open up the virtual keyboard using the same horizontal menu bar, and be prepared to press F11 to launch the boot menu when prompted during the restart.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/reset.JPG)
+##### Once successfully reaching the boot menu, you should be able to see a boot device 'UEFI: ATEN Virtual CDROM YSOJ'. Highlight it and press Enter.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/bootmenu.JPG)
+##### The ESXi installer should launch and will take a few minutes to do what it needs to do. 
+##### When the server boots up, you will be greeted with `Welcome to the VMware ESXi 6.7.0 Installation` Press `(Enter) Continue` then accept the EULA by pressing `F11`. 
