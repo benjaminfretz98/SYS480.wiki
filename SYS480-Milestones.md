@@ -68,7 +68,7 @@
 ##### 2. Select device > Local ATA Disk Samsung SSD, Set the Name: datastore2-super4
 ##### 3. Select partitioning options > Use full disk, VMFS 6
 ##### 4. Ready to complete > Finish
-##### The output to this process should look similar to below.
+##### The output to this process should look similar to the screenshot below.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/wooop.JPG)
 
 ---
