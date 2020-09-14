@@ -32,3 +32,43 @@
 ##### When the server boots up, you will be greeted with `Welcome to the VMware ESXi 6.7.0 Installation` Press `(Enter) Continue` then accept the EULA by pressing `F11` in the virtual keyboard. 
 ##### A prompt will appear instructing the selection of a Disk to Install or Upgrade. Select the `Micron_1300_MTFD` SSD.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/diskinstall.JPG)
+##### A prompt will appear due to the discovery of a previous ESXi installation and a VMFS datastore. 
+##### Select the bottom option, `Install ESXi, overwrite VMFS datastore`
+![](https://github.com/benjaminfretz98/SYS480/blob/master/exsivms.JPG)
+##### Choose the keyboard layout (Default).
+##### Set a root password. *Don't forget this or you will need to restart!*
+##### You will be prompted to `Confirm Install`. Press `(F11)` on the virtual keyboard to proceed with the install.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/confirm.JPG)
+##### Once the installation is complete, you will be prompted to remove installation data and reboot. Do this.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/reboi.JPG)
+##### When the server has completed it's reboot and has finalized the install, press `F2` using the virtual keyboard to begin configuration.
+---
+### `More ESXi Configuration / Configuring the Management Network`
+##### After pressing `F2` as mentioned in the previous step, the ESXi Server Configuration will open similar to that shown below.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/esxiiii.JPG)
+##### Using the Virtual Keyboard, navigate through the menu to configure the IPv4 address and hostname.
+##### IPv4 Address: `Configure Management Network > IPv4 Configuration > Set static IPv4 address and network configuration`
+![](https://github.com/benjaminfretz98/SYS480/blob/master/ipv4.JPG)
+##### Hostname: `Configure Management Network > DNS Configuration > Use the following DNS server addresses and hostname`
+![](https://github.com/benjaminfretz98/SYS480/blob/master/dns.JPG)
+##### After these configurations are made, press `ESC` followed by a `Yes (Y)`, followed by another `ESC`. The settings should have been applied.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/manage.JPG)
+
+---
+### `Access the Web Interface`
+##### From Viewportal, open up a web browser and type in the newly assigned hostname trailed by cyber.local (`https://super4.cyber.local/`)
+##### Sign in using the credentials that were set up earlier during the updated installation of ESXi.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/webinterface.JPG)
+
+---
+### `Configure Datastores`
+##### Inside the Web Interface, select the tab that says 'Storage' in the left-hand side column. In the pane on the right, select 'New datastore'.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/dataa.JPG)
+##### 1. Select creation type > Create new VMFS datastore,
+##### 2. Select device > Local ATA Disk Samsung SSD, Set the Name: datastore2-super4
+##### 3. Select partitioning options > Use full disk, VMFS 6
+##### 4. Ready to complete > Finish
+##### The output to this process should look similar to below.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/wooop.JPG)
+
+---
