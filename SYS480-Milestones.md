@@ -1,8 +1,7 @@
+---
 # **`Milestone 1`**
 ---
----
 ### `Accessing the IPMI`
----
 ---
 ##### Either through RDP, VPN, or physical presence, gain access to Champlain's network.
 ##### I live at Saint Paul Street, therefore I can access the IPMI through my desktop's web browser at:
