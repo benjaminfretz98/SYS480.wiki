@@ -16,5 +16,4 @@
 ##### Once successfully logged in, navigate to the "Virtual Media" tab in the horizontal options menu.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/virtual%20media.JPG)
 ##### Select the option "CD-ROM Image". In the section with 4 entry boxes, fill in the necessary host, path, user, and password to enable the mounting of the newer version of ESXi.
-
-![](https://github.com/benjaminfretz98/SYS480/blob/master/locallocation.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/cd-rom.JPG)
