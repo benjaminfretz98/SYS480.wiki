@@ -1,13 +1,19 @@
-# **Milestone 1**
+# **`Milestone 1`**
+---
 ---
 ### `Accessing the IPMI`
+---
+---
 ##### Either through RDP, VPN, or physical presence, gain access to Champlain's network.
 ##### I live at Saint Paul Street, therefore I can access the IPMI through my desktop's web browser at:
 ##### https://super-ipmi4.cyber.local/
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/super-ipmi-login.JPG) 
 ##### Login using the provided username and password.
 ---
+---
 ### `Mounting Virtual Media - Updating to ESXi 6.7x`
+---
+---
 ##### **Login through the Viewportal Web Client to access the shared folder referenced in this step.** 
 ##### https://viewportal.champlain.edu/portal/webclient/index.html#/launchitems 
 ##### Once you successfully RDP into a cyber.local box, navigate to the ipmi browser interface and log in like done in the previous step. In the horizontal options menu, select "Virtual Media".
@@ -19,7 +25,10 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/mount.JPG)
 
 ---
+---
 ### `Install ESXi 6.7x`
+---
+---
 ##### To initiate the installation of EXSi 6.7x, navigate to 'Remote Control' in the horizontal options menu, then select 'iKVM/HTML5'.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/remote.JPG)
 ##### Selecting 'iKVM/HTML5' will open a new window in which you can remotely control the EXSi server and access its CLI.
@@ -43,7 +52,10 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/reboi.JPG)
 ##### When the server has completed it's reboot and has finalized the install, press `F2` using the virtual keyboard to begin configuration.
 ---
+---
 ### `More ESXi Configuration / Configuring the Management Network`
+---
+---
 ##### After pressing `F2` as mentioned in the previous step, the ESXi Server Configuration will open similar to that shown below.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/esxiiii.JPG)
 ##### Using the Virtual Keyboard, navigate through the menu to configure the IPv4 address and hostname.
@@ -55,13 +67,19 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/manage.JPG)
 
 ---
+---
 ### `Access the Web Interface`
+---
+---
 ##### From Viewportal, open up a web browser and type in the newly assigned hostname trailed by cyber.local (`https://super4.cyber.local/`)
 ##### Sign in using the credentials that were set up earlier during the updated installation of ESXi.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/webinterface.JPG)
 
 ---
+---
 ### `Configure Datastores`
+---
+---
 ##### Inside the Web Interface, select the tab that says 'Storage' in the left-hand side column. In the pane on the right, select 'New datastore'.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/dataa.JPG)
 ##### 1. Select creation type > Create new VMFS datastore,
@@ -71,4 +89,5 @@
 ##### The output to this process should look similar to the screenshot below.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/wooop.JPG)
 
+---
 ---
