@@ -192,4 +192,17 @@
 `vyos@vyos# commit` \
 `vyos@vyos# save` 
 
+---
+---
+### `Deploying xUbuntu WAN-based Virtual Machine`
+---
+---
+##### Start this off the same way the VyOS virtual machine was launched, navigate to `Virtual Machines` and `Create / Register VM`.
+##### The new VM is to be named `xubuntu-wan`, compatibility set `ESXi 6.7 virtual machine`, OS family `Linux` and OS version `Ubuntu Linux (64-bit)`.
+##### For Select storage `datastore2-super4`.
+##### When customizing settings, increase Memory from `1024 to 3072`, add a second default sized hard disk (ensure both the original and new ones are thin provisioning to save space), assign the `VM Network` to the Network Adapter 1 *this is only temporary so updates can be downloaded during VM install*, and lastly `point the CD/DVD drive 1 to the Datastore xubuntu ISO shown below`.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/ubunt.JPG)
+##### Below is the overview of configuration just before the VM was deployed.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/ubuntuvm1.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/ubuntuvm2.JPG)
 
