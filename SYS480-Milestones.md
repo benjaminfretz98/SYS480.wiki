@@ -98,6 +98,12 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/vswit.JPG)
 ##### Name the vSwitch `480-WAN`, press the `x` on Uplink 1, and click `Add`.
 ##### Create another new vSwitch named `480-LAN`, also press the `x` on Uplink 1, and click `Add`.
+##### *once the vSwitches are created, port groups need to be created and assigned to their respective vSwitches*.
+##### Navigate to the `Port groups` tab (directly to the left of Virtual switches), and click `Add port group`.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/porrtgroup.JPG)
+##### Create two Port groups named 480-WAN and 480-LAN, and assign them to their respective vSwitches.
+##### Once finished, the port groups panel showed both newly created vSwitches associated with the newly created port groups.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/portgroupassociate.JPG)
 
 ---
 ---
