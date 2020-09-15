@@ -171,13 +171,25 @@
 `vyos@vyos# set interfaces ethernet eth1 address 10.0.17.2/24
 `vyos@vyos# commit`
 `vyos@vyos# save`
-##### Set the system DNS addresses
+##### Set the system DNS addresses and forwarding/listening information
 `vyos@vyos# set system name-server 192.168.4.4` \
 `vyos@vyos# set system name-server 192.168.4.5` \
+`vyos@vyos# set service dns forwarding listen-address 10.0.17.2` \
+`vyos@vyos# set service dns forwarding allow-from 10.0.17.0/24` \
+`vyos@vyos# set service dns forwarding name-server 192.168.4.4` \
+`vyos@vyos# set service dns forwarding name-server 192.168.4.5` \
 `vyos@vyos# commit` \
 `vyos@vyos# save`
 ##### Set the Gateway address
 `vyos@vyos# set protocols static route 0.0.0.0/0 next-hop 192.168.3.250` \
 `vyos@vyos# commit` \
 `vyos@vyos# save`
-#####
+##### Set NAT source rule to masquerade IP addresses coming from 10.0.17.0/24
+`vyos@vyos# set nat source rule 10 description "NAT from eth1 to eth0 (480-WAN to Foster)"` \
+`vyos@vyos# set nat source rule 10 outbound-interface eth0` \
+`vyos@vyos# set nat source rule 10 source address 10.0.17.0/24` \
+`vyos@vyos# set nat source rule 10 translation address masquerade` \
+`vyos@vyos# commit` \
+`vyos@vyos# save` 
+
+
