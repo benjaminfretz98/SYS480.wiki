@@ -205,4 +205,12 @@
 ##### Below is the overview of configuration just before the VM was deployed.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/ubuntuvm1.JPG)
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/ubuntuvm2.JPG)
+##### Power on the newly deployed Ubuntu VM. The following steps run through the initial installation.
+##### 1) `Install Xubuntu`
+##### 2) `Continue` (Default Keyboard)
+##### 3) `Continue` (Default - Download updates while installing Xubuntu)
+##### 4) `Erase disk and install Xubuntu`
+##### 5) `SCSI33(0,0,0)(sda) - 17.2 GB VMware Virtual disk`
+##### 6) `Install now`
+##### 7) Enter in Timezone, Username, Hostname, and Password. `Install`.
 
