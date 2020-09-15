@@ -154,8 +154,9 @@
 `vyos@vyos# save` \
 `vyos@vyos# show interfaces` \
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/showint.JPG)
-#####
-#####
+##### Once there are no associated MAC addresses, right click the VM in VMware and shut it down (ungracefully).
+##### Take a snapshot of the VM in its current shut down address-less state. This will be used for cloning later on.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/shut.JPG)
 #####
 #####
 #####
