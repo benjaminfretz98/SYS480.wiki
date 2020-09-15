@@ -166,10 +166,10 @@
 `vyos@vyos# delete interfaces ethernet eth0 address dhcp` \
 `vyos@vyos# set interfaces ethernet eth0 address 192.168.3.44/24` \
 `vyos@vyos# commit` \
-`vyos@vyos# save` \
+`vyos@vyos# save`
 ##### Properly configure eth1 (480-WAN) with the static address of 10.0.17.2
 `vyos@vyos# set interfaces ethernet eth1 address 10.0.17.2/24` \
-`vyos@vyos# commit`
+`vyos@vyos# commit` \
 `vyos@vyos# save`
 ##### Set the system DNS addresses and forwarding/listening information
 `vyos@vyos# set system name-server 192.168.4.4` \
