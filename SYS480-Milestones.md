@@ -157,9 +157,18 @@
 ##### Once there are no associated MAC addresses, right click the VM in VMware and shut it down (ungracefully).
 ##### Take a snapshot of the VM in its current shut down address-less state. This will be used for cloning later on.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/shut.JPG)
-#####
-#####
-#####
-#####
-#####
+##### Additionally, go to the VM settings and remove network adapter 3 (480-LAN)
+##### Once the snapshot has been acquired and the adapter has been deleted, power on the VM again. DHCP assigned an IPv4 address to eth0. 
+![](https://github.com/benjaminfretz98/SYS480/blob/master/inter.JPG)
+##### Properly configure eth0 (Foster) with the static address of 192.168.3.44
+`vyos@vyos:~$ config` \
+`vyos@vyos# show interfaces` \
+`vyos@vyos# delete interfaces ethernet eth0 address dhcp` \
+`vyos@vyos# set interfaces ethernet eth0 address 192.168.3.44/24` \
+`vyos@vyos# commit` \
+`vyos@vyos# save` \
+##### Properly configure eth1 (480-WAN) with the static address of 10.0.17.2
+`vyos@vyos# set interfaces ethernet eth1 address 10.0.17.2/24
+`vyos@vyos# commit`
+`vyos@vyos# save`
 #####
