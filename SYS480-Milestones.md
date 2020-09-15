@@ -113,3 +113,15 @@
 
 ---
 ---
+### `Deploying VyOS 1.3 Firewall Virtual Machine`
+---
+---
+##### Select `Virtual Machines` in the Navigator column, and choose to `Create / Register VM`. The following options were specified during configuration.
+##### 1) Select creation type: `Create a new virtual machine`
+##### 2) Select a name and guest OS: `480-fw4` , `ESXi 6.5 virtual machine` , `Linux` , `Debian GNU/Linux 9 (64 bit)`
+##### 3) Select storage: `datastore2-super4`
+##### 4a) Customize settings: Add 2 new network adapters *the button is near the top of the customization window - there should be 3 in total*
+##### 4b) Customize settings: Assign network adapter 1 to `VM Network`, assign network adapter 2 to `480-LAN`, assign network adapter 3 to `480-WAN`
+##### 4c) Reduce the Memory from 2048 MB to 1024 MB, and reduce the hard disk from 16 GB to 8 GB. Within the expanded `Hard disk 1` options, set Disk Provisioning to `Thin provisioned`.
+##### 4d)   
+##### 5) Ready to complete
