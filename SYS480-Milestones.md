@@ -123,5 +123,8 @@
 ##### 4a) Customize settings: Add 2 new network adapters *the button is near the top of the customization window - there should be 3 in total*
 ##### 4b) Customize settings: Assign network adapter 1 to `VM Network`, assign network adapter 2 to `480-LAN`, assign network adapter 3 to `480-WAN`
 ##### 4c) Reduce the Memory from 2048 MB to 1024 MB, and reduce the hard disk from 16 GB to 8 GB. Within the expanded `Hard disk 1` options, set Disk Provisioning to `Thin provisioned`.
-##### 4d)   
-##### 5) Ready to complete
+##### 4d) Change the CD/DVD Drive 1 from Host device to `Datastore ISO file` and navigate to the VyOS .iso previously uploaded to the datastore.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/datastreee.JPG)
+##### 5) Ready to complete - everything looks correct, press `Finish`
+![](https://github.com/benjaminfretz98/SYS480/blob/master/finalset1.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/thinprov2.JPG)
