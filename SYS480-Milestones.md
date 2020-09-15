@@ -175,9 +175,9 @@
 `vyos@vyos# set system name-server 192.168.4.4` \
 `vyos@vyos# set system name-server 192.168.4.5` \
 `vyos@vyos# commit` \
-`vyos@vyos# save` \
+`vyos@vyos# save`
 ##### Set the Gateway address
 `vyos@vyos# set protocols static route 0.0.0.0/0 next-hop 192.168.3.250` \
 `vyos@vyos# commit` \
-`vyos@vyos# save` \
+`vyos@vyos# save`
 #####
