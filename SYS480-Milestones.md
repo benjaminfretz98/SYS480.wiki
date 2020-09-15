@@ -221,5 +221,31 @@
 ### `Generalizing then Configuring Xubuntu virtual machine`
 ---
 ---
+##### The first step I took after logging in was to launch terminal and install git. This was so I could pull a script off of github which should help make this virtual machine easily cloneable. 
+`sudo apt-get install git -y` \
+`git clone https://github.com/gmcyber/480share`
+##### Once the repository is cloned, find the `ubuntu-sealer.sh` bash script. This script does numerous tasks including wiping command history, clearing ssh keys, wiping the hostname, installing openssh-server, installing vm-tools-desktop, halts apt updates and upgrades, among other things.
+##### Make sure you are in root, then traverse back to the git repository.
+`chmod +x ubuntu-sealer.sh` *This will make the script executable with a ./* \
+`./ubuntu-sealer.sh` \
+`cd ..` \
+`rm -rf 480share/` \
+`shutdown -h now` 
+##### Once it has completely shutdown, go into the ESXi VM settings and switch the CD/DVD drive 1 to point at `Host Device` instead of the Datastore ISO.
+##### At this point, take a Base snapshot of the Xubuntu VM.
+---
+##### Once the snapshot has been taken, go back into the VM settings and change Network Adapter 1 from `VM Network` to `480-WAN`. Boot up the VM.
+##### Log in and click the networking icon near the top right corner then select `Edit Connections...`
+##### Assign static networking information to the box using an IP from 480-WAN. See below for my specific config.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/wiredconn.JPG)
+##### Disconnect and reconnect the network connection to utilize the newly entered ipv4 information.
+##### There you have it! It works!
+##### Test 1 - `tracepath champlain.edu -bm 4`
+![](https://github.com/benjaminfretz98/SYS480/blob/master/test1.JPG)
+##### Test 2 - Navigate to `champlain.edu` over the 480-WAN with web browser.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/test2.JPG)
+
+
+
 
 
