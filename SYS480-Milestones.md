@@ -93,6 +93,11 @@
 ##### Once complete, the Datastore browser should look something like this.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/2ch.JPG)
 ##### From here, it is now necessary to create new vSwitches for the 480-WAN and 480-LAN networks.
-##### Using the Navigator column, select `Networking`. Within the Networking pane, select `Virtual switches` and `Add standard virtual switch`
+##### Using the Navigator column, select `Networking`. 
+##### Within the Networking pane, select `Virtual switches` and `Add standard virtual switch`
+![](https://github.com/benjaminfretz98/SYS480/blob/master/vswit.JPG)
+##### Name the vSwitch `480-WAN`, press the `x` on Uplink 1, and click `Add`.
+##### Create another new vSwitch named `480-LAN`, also press the `x` on Uplink 1, and click `Add`.
+
 ---
 ---
