@@ -144,15 +144,15 @@
 ##### Log back in using the username `vyos` and the newly created password.
 ---
 ##### Begin configuration by elevating to configure mode, viewing the interfaces and deleting the MAC addresses that are already linked to them.
-##### `vyos@vyos:~$ config`
-##### `vyos@vyos# show interfaces`
-##### `vyos@vyos# delete interfaces ethernet eth0 hw-id`
-##### `vyos@vyos# delete interfaces ethernet eth1 hw-id`
-##### `vyos@vyos# delete interfaces ethernet eth2 hw-id`
-##### `vyos@vyos# set interfaces ethernet eth0 address dhcp`
-##### `vyos@vyos# commit`
-##### `vyos@vyos# save`
-##### `vyos@vyos# show interfaces`
+`vyos@vyos:~$ config` \
+`vyos@vyos# show interfaces` \
+`vyos@vyos# delete interfaces ethernet eth0 hw-id` \
+`vyos@vyos# delete interfaces ethernet eth1 hw-id` \
+`vyos@vyos# delete interfaces ethernet eth2 hw-id` \
+`vyos@vyos# set interfaces ethernet eth0 address dhcp` \
+`vyos@vyos# commit` \
+`vyos@vyos# save` \
+`vyos@vyos# show interfaces` \
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/showint.JPG)
 #####
 #####
