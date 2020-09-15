@@ -213,4 +213,13 @@
 ##### 5) `SCSI33(0,0,0)(sda) - 17.2 GB VMware Virtual disk`
 ##### 6) `Install now`
 ##### 7) Enter in Timezone, Username, Hostname, and Password. `Install`.
+##### Once the installation is complete, you will be presented with this screen.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/complete.JPG)
+##### Restart as instructed before logging in.
+---
+---
+### `Generalizing then Configuring Xubuntu virtual machine`
+---
+---
+
 
