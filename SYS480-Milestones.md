@@ -168,7 +168,7 @@
 `vyos@vyos# commit` \
 `vyos@vyos# save` \
 ##### Properly configure eth1 (480-WAN) with the static address of 10.0.17.2
-`vyos@vyos# set interfaces ethernet eth1 address 10.0.17.2/24
+`vyos@vyos# set interfaces ethernet eth1 address 10.0.17.2/24` \
 `vyos@vyos# commit`
 `vyos@vyos# save`
 ##### Set the system DNS addresses and forwarding/listening information
