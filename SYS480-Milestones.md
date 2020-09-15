@@ -239,11 +239,13 @@
 ##### Assign static networking information to the box using an IP from 480-WAN. See below for my specific config.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/wiredconn.JPG)
 ##### Disconnect and reconnect the network connection to utilize the newly entered ipv4 information.
-##### There you have it! It works!
+---
 ##### Test 1 - `tracepath champlain.edu -bm 4`
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/test1.JPG)
 ##### Test 2 - Navigate to `champlain.edu` over the 480-WAN with web browser.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/test2.JPG)
+---
+##### There you have it! It works!
 
 
 
