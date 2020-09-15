@@ -92,6 +92,12 @@
 ##### Select the newly created isos directory and upload both the VyOS 1.3 .iso and the xUbuntu-20.04 .iso from the `\\480-SHARE\isos\` folder.
 ##### Once complete, the Datastore browser should look something like this.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/2ch.JPG)
+
+---
+---
+### `Creating a virtual 480-WAN and 480-LAN`
+---
+---
 ##### From here, it is now necessary to create new vSwitches for the 480-WAN and 480-LAN networks.
 ##### Using the Navigator column, select `Networking`. 
 ##### Within the Networking pane, select `Virtual switches` and `Add standard virtual switch`
