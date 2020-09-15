@@ -128,3 +128,12 @@
 ##### 5) Ready to complete - everything looks correct, press `Finish`
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/finalset1.JPG)
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/thinprov2.JPG)
+##### After completing the deployment, navigate back to `Virtual Machines` in the Navigator column and the new 480-fw4 is there. Right click it and select `Edit settings`. 
+##### *Ensure the CD/DVD Drive 1 is connected!*
+![](https://github.com/benjaminfretz98/SYS480/blob/master/vyosvmsettings.JPG)
+##### Launch the VM.
+---
+---
+### `Configuring VyOS 1.3`
+---
+---
