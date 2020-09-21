@@ -3,5 +3,5 @@
 ***
 * [[SYS480-Milestones]]
 * [[SYS480-Tech-Journal]]
-* [[SYS480-Weekly-Reflections]]
+* [[SYS480-Weekly-Reflections-FA2020]]
 ***
