@@ -1,14 +1,33 @@
 ---
-### Week 1 - 09/01/20
+### Week 1 | `08/31 - 09/06`
 ---
 ##### Week was was fun. I enjoyed most of my classes and I felt that I was going to learn a nice variety of cyber related things this year. I definitely procrastinated the work that I had, but in most classes (this one included) I didn't have much due in the first week.
 ---
-### Week 2
+### Week 2 | `09/07 - 09/13`
 ---
 ##### This week I worked on the milestone 1, where we had to install the new version of eSXI as well as a vyos firewall and an ubuntu box. This doesn't sound like too much, and if I weren't also carefully documenting it all it probably wouldn't have taken as long as it did. Also, I learned a valuable lesson. I was ~ 4 hours into some documentation and reloaded my page accidentally. I had never saved the page at all, as I was just switching between Write and Preview while I was editing. This was frustrating and I lost all that I had worked on that day. Lesson learned.
 ---
-### Week 3
+### Week 3 | `09/14 - 09/20`
 ---
 ##### I really strived to not procrastinate this week, and so far I'm on track. Today (Monday) got away from me a bit, but I've got nothing due until Wednesday. While this is true, my Wednesday is quite hectic with this milestone being due along with multiple labs in ethical hacking, netforensics, and my capstone. Adding in my position at the Leahy Center, I'm beginning to realize how crazy this year is going to be... what did I sign myself up for. I haven't ran into any major issues with any labs yet that I was unable to overcome, so I don't have too much to comment yet about the technical side of my assignments.
 ---
-### Week 4
+### Week 4 | `09/21 - 09/27`
+---
+##### info
+---
+### Week 5 | `09/28 - 10/04`
+---
+##### info 
+---
+### Week 6 | `10/05 - 10/11`
+---
+##### info
+---
+### Week 7 | `10/12 - 10/18`
+---
+##### info
+---
+### Week 8 | `10/19 - 10/25`
+---
+##### info
+---
