@@ -86,7 +86,7 @@
 `Install-ADDSForest -DomainName fretz.local`
 ##### This should automatically disconnect you once it restarts to finalize the new forest. Give it time to boot up, then reconnect using SSH.
 ##### Once back on the box, DNS comes next. When the forest is created, a primary forward lookup zone is made automatically. We need to create a primary reverse lookup zone, then add A records for each host we currently have on the network. 
-`Add-DnsServerPrimaryZone -NetworkID "<networkid/cidr>" -ReplicationScope "Forest" \
+`Add-DnsServerPrimaryZone -NetworkID "<networkid/cidr>" -ReplicationScope "Forest"` \
 `Add-DnsServerResourceRecordA -Name <hostname> -ZoneName "<domain.local> -AllowUpdateAny -IPv4Address "<IPv4 Address> -TimeToLive 01:00:00 -CreatePTR`
 ##### The actual commands I ran for this specific setup are shown in the screenshot below.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/dddnnnsss.JPG)
