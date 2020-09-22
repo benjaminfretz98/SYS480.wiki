@@ -24,3 +24,7 @@
 ##### The first important thing to note is when requested to pick an administrator password, **Do not enter one in*
 ##### To skip this step, alt-tab out of the VM and open the On-Screen Keyboard using the Windows search bar. 
 ##### Within the virtual keyboard, press `CTRL` + `SHIFT` + `F3` ![](https://github.com/benjaminfretz98/SYS480/blob/master/on-screen-keyboard.JPG)
+##### Once the box automatically reboots, press 'Yes' if network discovery prompt appears. Do **NOT** press OK in the System Preparation Tool, just move it to the side.
+##### Launch a command prompt and type `sconfig`
+##### Change the time zone to Eastern Time (US and Canada), change `Windows Update Settings:` to (M)anual, Download and Install ALL Updates, and SKIP the Windows Activation. The box will likely reboot numerous times. Continue ignoring the System Preparations Tool and continue re-launching cmd and downloading/installing all updates until there are no more to install. 
+##### Additionally, install VMWare Tools.
