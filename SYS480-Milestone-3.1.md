@@ -58,5 +58,16 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/generalize.JPG)
 ##### After the intimidating error box pops up, reboot the box. The System Prep Tool will pop up again. Repeat this step, and this time the box should successfully generalize and shut down.
 ---
+### `Active Directory Networking`
+---
+##### While the VM is still shut down, traverse to its settings menu and change the Network Adapter from `VM Network` to `480-WAN`.
+##### Boot up the box, select default language and create an admin password. Login to the box, launch command prompt and type `sconfig`
+##### Press option `8) Network Settings` then select the only network adapter `1`. 
+##### Assign the following networking information
+![](https://github.com/benjaminfretz98/SYS480/blob/master/nic.JPG)
+---
+### `Configuring Active Directory Domain Services`
+---
+##### The first 
 
 
