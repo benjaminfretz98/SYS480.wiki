@@ -13,3 +13,6 @@
 ##### I used computability of `ESXi 6.5`, decided by choosing the previous version than what I currently have installed (ESXi 6.7), 
 ##### the Guest OS family is `Windows`, and 
 ##### the Guest OS version is `Microsoft Windows Server 2016 or later (64-bit)`. 
+##### Same as the others, Windows Server 2019 is being stored on the larger datastore (datastore2).
+##### Recommended settings under **4 Customize Settings** are good for the most part. Add a second hard drive, and make sure both of them are thinly provisioned. Set the network adapter to `VM Network` to make updating possible initially, but this will be later changed. Point the CD/DVD Drive 1 to the recently mounted Windows Server 2019 ISO.
+##### *this process is very similar (aside from the settings specified above) to the one covered in more detail with pictures [here](https://github.com/benjaminfretz98/SYS480/wiki/SYS480-Milestone-1#deploying-vyos-13-firewall-virtual-machine). 
