@@ -91,7 +91,7 @@
 ##### The actual commands I ran for this specific setup are shown in the screenshot below.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/largedns.JPG)
 ##### *Note - an error appeared because the forward resource record for dc already exists, I ran the command to create the associated reverse PTR record*
-##### *Also note - change the DNS address on the ubuntu box from `10.0.17.2` to `10.0.17.4`
+##### *Also note - change the DNS address on the ubuntu box from `10.0.17.2` to `10.0.17.4`*
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/newwwwdns.JPG)
 
 ---
