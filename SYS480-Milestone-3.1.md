@@ -89,7 +89,7 @@
 `Add-DnsServerPrimaryZone -NetworkID "<networkid/cidr>" -ReplicationScope "Forest"` \
 `Add-DnsServerResourceRecordA -Name <hostname> -ZoneName "<domain.local> -AllowUpdateAny -IPv4Address "<IPv4 Address> -TimeToLive 01:00:00 -CreatePTR`
 ##### The actual commands I ran for this specific setup are shown in the screenshot below.
-![](https://github.com/benjaminfretz98/SYS480/blob/master/dddnnnsss.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/largedns.JPG)
 ##### *Note - an error appeared because the forward resource record for dc already exists, I ran the command to create the associated reverse PTR record*
 
 
