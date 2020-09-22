@@ -78,7 +78,7 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/succes.JPG)
 
 ---
-### `Configuring ADDS, DNS, and DHCP using PowerShell`
+### `Configuring ADDS and DNS using PowerShell`
 ---
 ##### Ensure configurations are being completed in the PowerShell SSH session with the DC from Ubuntu
 ##### Start with ADDS - Type the following:
@@ -91,6 +91,10 @@
 ##### The actual commands I ran for this specific setup are shown in the screenshot below.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/largedns.JPG)
 ##### *Note - an error appeared because the forward resource record for dc already exists, I ran the command to create the associated reverse PTR record*
+---
+### Configuring DHCP using PowerShell
+---
+##### 
 
 
 
