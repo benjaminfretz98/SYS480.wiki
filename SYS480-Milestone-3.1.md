@@ -16,3 +16,11 @@
 ##### Same as the others, Windows Server 2019 is being stored on the larger datastore (datastore2).
 ##### Recommended settings under **4 Customize Settings** are good for the most part. Add a second hard drive, and make sure both of them are thinly provisioned. Set the network adapter to `VM Network` to make updating possible initially, but this will be later changed. Point the CD/DVD Drive 1 to the recently mounted Windows Server 2019 ISO.
 ##### *Note - this process is very similar (aside from the settings specified above) to the one covered in more detail with pictures [here](https://github.com/benjaminfretz98/SYS480/wiki/SYS480-Milestone-1#deploying-vyos-13-firewall-virtual-machine). 
+##### Finish and turn on the Virtual Machine. 
+---
+### `Installing a cloneable/clean version of Windows Server 2019`
+---
+##### Begin going through the Window installation, using a custom new installation and installing it on one of the two virtual hard disks associated with the box. 
+##### The first important thing to note is when requested to pick an administrator password, **Do not enter one in*
+##### To skip this step, alt-tab out of the VM and open the On-Screen Keyboard using the Windows search bar. 
+##### Within the virtual keyboard, press `CTRL` + `SHIFT` + `F3` ![](https://github.com/benjaminfretz98/SYS480/blob/master/on-screen-keyboard.JPG)
