@@ -68,8 +68,21 @@
 ##### Once the IP address is set, you will be prompted for Network Discovery and select `Yes` to avoid a headache later on.
 ##### Return to the previous menu using option `4)`. Select option `2` to change the computer name. I changed mine to `dc`.
 ---
-### `Configuring Active Directory Domain Services`
+### `Remotely Connecting to the Domain Controller`
 ---
-##### The first 
+##### From here moving forward, almost (if not all) configurations will be made using SSH from the xubuntu server into the DC
+##### Due to previous steps, Open SSH is set up and running so to start we launch the ubuntu box, open a terminal and attempt to connect with the DC:
+`ssh bfretz-adm@10.0.17.4`
+##### Confirm the connection with `(y)` then type in the password when prompted.
+##### The terminal should change to a PowerShell shell meaning the connection was successful.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/succes.JPG)
+
+---
+### `Configuring ADDS, DNS, and DHCP using PowerShell`
+---
+##### Ensure configurations are being completed in the PowerShell SSH session with the DC from Ubuntu
+##### Start with ADDS - Type the following:
+`Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools`
+
 
 
