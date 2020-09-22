@@ -37,4 +37,9 @@
 ---
 ### `Installing OpenSSH Server / Defaulting SSH into PowerShell`
 ---
-##### 
+##### To start, add a new windows capability for an Open SSH server.
+##### `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
+##### `Start-Service sshd`
+##### `Set-Service -name sshd -StartupType Automatic`
+##### `Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`
+##### `New-ItemProperty -Path HKLM:\Software\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`
