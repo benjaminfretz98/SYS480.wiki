@@ -45,3 +45,18 @@
 `Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`
 ##### Set SSH Default to PowerShell instead of CMD shell
 `New-ItemProperty -Path HKLM:\Software\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`
+
+---
+### `Launch Disk Cleanup Tool`
+---
+##### Click on the Windows search bar and type 'Disk Cleanup'. Launch the tool and select all the files and click 'OK'.
+---
+### `Finalize the generalized version of Windows Server 2019`
+---
+##### Turn attention to the `System Preparation Tool 3.14` that was moved to the side when initially launching Windows Server 2019. Running this tool is the last step to readying the server for its generalized snapshot. 
+##### Select the following options: Enter System Out-of-Box Experience (OOBE), Generalize, Shutdown
+![](https://github.com/benjaminfretz98/SYS480/blob/master/generalize.JPG)
+##### After the intimidating error box pops up, reboot the box. The System Prep Tool will pop up again. Repeat this step, and this time the box should successfully generalize and shut down.
+---
+
+
