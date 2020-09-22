@@ -27,4 +27,14 @@
 ##### Once the box automatically reboots, press 'Yes' if network discovery prompt appears. Do **NOT** press OK in the System Preparation Tool, just move it to the side.
 ##### Launch a command prompt and type `sconfig`
 ##### Change the time zone to Eastern Time (US and Canada), change `Windows Update Settings:` to (M)anual, Download and Install ALL Updates, and SKIP the Windows Activation. The box will likely reboot numerous times. Continue ignoring the System Preparations Tool and continue re-launching cmd and downloading/installing all updates until there are no more to install. 
-##### Additionally, install VMWare Tools.
+##### Additionally, install VMWare Tools. This is done by right-clicking the VM, hovering over `Guest OS` and selecting `Install VMware Tools`
+---
+### `Deploy local admin user`
+---
+##### To deploy a local admin user, launch PowerShell as an administrator and run the following commands.
+##### `New-LocalUser -Name <username>`
+##### `Add-LocalGroupMember -Group 'Administrators' -Member 'bfretz-adm'`
+---
+### `Installing OpenSSH Server / Defaulting SSH into PowerShell`
+---
+##### 
