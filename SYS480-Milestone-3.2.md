@@ -34,9 +34,19 @@
 ##### 4) Configure CEIP: `I didn't join the VMware CEIP either / Next`
 ##### 5) Ready to complete: `Finish`
 ---
-### `t`
+### `Accessing vSphere`
 ---
-##### t
+##### When Stage 2 completes, there will be an alert letting you know. For me, a browser popped up already with the address of my newly installed vSphere, but I noticed there was a complaint about browser-os combination not being supported so I downloaded Chrome, then navigated to `https://vcenter.fretz.local`
+##### Here I was greeted with a familiar prompt to launch vCenter using either HTML5 or Flex (Flex is depreciated). I've always used HTML5. After getting redirected to a login page, enter `Username: administrator@vsphere.local / Password: Ch@mpl@1n!20 to login.
 ---
-### `t`
+### `Adding a Datacenter`
 ---
+##### Once inside the vSphere Client, right click `vcenter.fretz.local` located in the leftmost column in the window. Select `New Datacenter...` and name it `480-fretz`
+##### Right click on the newly created `480-fretz` and select `Add Host...`
+##### 1) Hostname or IP address: `super4.cyber.local`
+##### 2) Enter in the Credentials used to login to `https://super4.cyber.local` - **Accept the Security Alert**
+##### 3) Host summary: `Next`
+##### 4) Assign License: `Next`
+##### 5) Lockdown mode: `Next`
+##### 6) VM location: `Next`
+##### 7) Ready to complete: `Finish`
