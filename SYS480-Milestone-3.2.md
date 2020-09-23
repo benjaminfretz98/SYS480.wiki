@@ -50,3 +50,6 @@
 ##### 5) Lockdown mode: `Next`
 ##### 6) VM location: `Next`
 ##### 7) Ready to complete: `Finish`
+---
+##### This is the end of Milestone 3.2
+---
