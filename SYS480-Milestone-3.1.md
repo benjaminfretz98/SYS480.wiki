@@ -100,7 +100,7 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/newwwwdns.JPG)
 
 ---
-### Configuring DHCP using PowerShell
+### `Configuring DHCP using PowerShell`
 ---
 ##### The following commands: install dhcp, create address pool, set default gateway, specify dns name of dhcp server, set dns domain name, set dns server address, authorize the dhcp server in AD. *in order*
 `Install-WindowsFeature -Name 'DHCP' -IncludeManagementTools` \
@@ -113,13 +113,13 @@
 `Restart-Service dhcpserver`
 
 ---
-### Installing Remmina on Ubuntu (for RDP to Domain Controller)
+### `Installing Remmina on Ubuntu (for RDP to Domain Controller)`
 ---
 ##### Install the remmina package
 `sudo apt install remmina -y`
 
 ---
-### Enable RDP on Domain Controller
+### `Enable RDP on Domain Controller`
 ---
 ##### SSH into the DC from Ubuntu and enable RDP using the following two commands:
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/rulefirewall1.JPG)
