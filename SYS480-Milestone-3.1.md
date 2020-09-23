@@ -102,7 +102,7 @@
 ---
 ### Configuring DHCP using PowerShell
 ---
-##### The following commands: install dhcp, create address pool, set default gateway, specify dns name of dhcp server, set dns domain name / server address, authorize the dhcp server in AD.
+##### The following commands: install dhcp, create address pool, set default gateway, specify dns name of dhcp server, set dns domain name, set dns server address, authorize the dhcp server in AD. *in order*
 `Install-WindowsFeature -Name 'DHCP' -IncludeManagementTools` \
 `Add-DhcpServerV4Scope -Name "Workstations" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active` \
 `Set-DhcpServerV4OptionValue -OptionID 3 -Value 10.0.17.2 -ScopeID 10.0.17.0 -ComputerName dc.fretz.local` \
