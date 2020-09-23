@@ -1,13 +1,25 @@
 ---
 # **`Milestone 3.2`**
 ---
-### `t`
+### `Uploading and Mounting the VMware vCenter .ISO`
 ---
-##### t
+##### The vCenter ISO is located on foster-synology. To reach it, repeat the steps covered in Milestone 1 underneath [the 'Configure Datastores' section](https://github.com/benjaminfretz98/SYS480/wiki/SYS480-Milestone-1#configure-datastores) and select `VMware-VCSA-all-6.7.0-15976714.iso`
+##### Create a folder on datastore2 named `vmware` and save the .iso within it.
+##### Once the iso is saved to the datastore, navigate to the xubuntu-wan VM settings and shut it down. Disconnect the CD/ROM, and connect the newly uploaded .iso. Boot up the VM.
 ---
-### `t`
+### `Installing vCenter using the VMware VCSA`
 ---
-##### t
+##### The newly connected ISO should now sitting on the desktop of the ubuntu machine.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/vsca.JPG)
+##### Within a terminal, navigate to its directory and begin the installation process:
+`cd /media/bfretz/VMware\ VCSA/vcsa-ui-installer/lin64/`
+`./installer`
+##### After running `./installer` within the lin64 directory, the vCenter Server Appliance Installer GUI will pop-up. Press `Install`.
+##### 1) Introduction: Default `Next`
+##### 2) EULA: `I accept the terms of the license agreement / Next`
+##### 3) Select deployment type: Default `Next`
+##### 4) Appliance deployment target: `ESXi host: super4.cyber.local / Port: 443 (Default) / <root>/<password>`
+##### *this should bring up a certificate prompt, hit `Next`*
 ---
 ### `t`
 ---
