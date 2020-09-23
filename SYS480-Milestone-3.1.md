@@ -85,7 +85,12 @@
 `Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools` \
 `Install-ADDSForest -DomainName fretz.local`
 ##### This should automatically disconnect you once it restarts to finalize the new forest. Give it time to boot up, then reconnect using SSH.
-##### Once back on the box, DNS comes next. When the forest is created, a primary forward lookup zone is made automatically. We need to create a primary reverse lookup zone, then add A records for each host we currently have on the network. 
+---
+##### Once back on the box, add some domain permissions for bfretz-adm:
+`Add-AdGroupMember -Identity "Domain Admins" -Members bfretz-adm`
+
+---
+##### DNS comes next. When the forest is created, a primary forward lookup zone is made automatically. We need to create a primary reverse lookup zone, then add A records for each host we currently have on the network. 
 `Add-DnsServerPrimaryZone -NetworkID "<networkid/cidr>" -ReplicationScope "Forest"` \
 `Add-DnsServerResourceRecordA -Name <hostname> -ZoneName "<domain.local> -AllowUpdateAny -IPv4Address "<IPv4 Address> -TimeToLive 01:00:00 -CreatePTR`
 ##### The actual commands I ran for this specific setup are shown in the screenshot below.
@@ -97,7 +102,12 @@
 ---
 ### Configuring DHCP using PowerShell
 ---
-##### 
+##### To first install, then configure a DHCP server scope, then authorize the server in AD, type:
+`Install-WindowsFeature -Name 'DHCP' -IncludeManagementTools` \
+`Add-DhcpServerV4Scope -Name "Pool1" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0` \
+`Add-DhcpServerInDC` \
+##### Notify Server Manager that the DHCP server has been configured
+`Set-ItemProperty -Path registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\ServerManager\Roles\12 -Name ConfigurationState -Value 2`
 
 
 
