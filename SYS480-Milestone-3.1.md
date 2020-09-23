@@ -113,7 +113,19 @@
 `Restart-Service dhcpserver`
 
 ---
+### Installing Remmina on Ubuntu (for RDP to Domain Controller)
+---
+##### Install the remmina package
+`sudo apt install remmina -y`
 
-
+---
+### Enable RDP on Domain Controller
+---
+##### SSH into the DC from Ubuntu and enable RDP using the following two commands:
+![](https://github.com/benjaminfretz98/SYS480/blob/master/rulefirewall1.JPG)
+##### Once these two are run successfully, RDP should be possible from the ubuntu box.
+---
+##### This is the end of Milestone 3.1
+---
 
 
