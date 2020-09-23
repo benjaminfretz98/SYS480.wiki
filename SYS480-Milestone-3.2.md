@@ -20,6 +20,12 @@
 ##### 3) Select deployment type: Default `Next`
 ##### 4) Appliance deployment target: `ESXi host: super4.cyber.local / Port: 443 (Default) / <root>/<password>`
 ##### *this should bring up a certificate prompt, hit `Next`*
+##### 5) Set up appliance VM: `VM name: vCenter / Set root password: Ch@mpl@1n!20 / Next`
+##### 6) Select deployment size: `Deployment size: Tiny / Storage size: Default / Next`
+##### 7) Select datastore: `datastore2-super4 / Enable Thin Disk Mode / Next`
+##### 8) ![](https://github.com/benjaminfretz98/SYS480/blob/master/finalized.JPG)
+##### 9) Ready to complete stage 1: `Finish`
+
 ---
 ### `t`
 ---
