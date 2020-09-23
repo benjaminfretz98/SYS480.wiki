@@ -9,9 +9,7 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/super-ipmi-login.JPG) 
 ##### Login using the provided username and password.
 ---
----
 ### `Mounting Virtual Media - Updating to ESXi 6.7x`
----
 ---
 ##### **Login through the Viewportal Web Client to access the shared folder referenced in this step.** 
 ##### https://viewportal.champlain.edu/portal/webclient/index.html#/launchitems 
@@ -24,9 +22,7 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/mount.JPG)
 
 ---
----
 ### `Install ESXi 6.7x`
----
 ---
 ##### To initiate the installation of EXSi 6.7x, navigate to 'Remote Control' in the horizontal options menu, then select 'iKVM/HTML5'.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/remote.JPG)
@@ -51,9 +47,7 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/reboi.JPG)
 ##### When the server has completed it's reboot and has finalized the install, press `F2` using the virtual keyboard to begin configuration.
 ---
----
 ### `More ESXi Configuration / Configuring the Management Network`
----
 ---
 ##### After pressing `F2` as mentioned in the previous step, the ESXi Server Configuration will open similar to that shown below.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/esxiiii.JPG)
@@ -66,18 +60,14 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/manage.JPG)
 
 ---
----
 ### `Access the Web Interface`
----
 ---
 ##### From Viewportal, open up a web browser and type in the newly assigned hostname trailed by cyber.local (`https://super4.cyber.local/`)
 ##### Sign in using the credentials that were set up earlier during the updated installation of ESXi.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/webinterface.JPG)
 
 ---
----
 ### `Configure Datastores`
----
 ---
 ##### Inside the Web Interface, select the tab that says 'Storage' in the left-hand side column. In the pane on the right, select 'New datastore'.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/dataa.JPG)
@@ -94,9 +84,7 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/2ch.JPG)
 
 ---
----
 ### `Creating a virtual 480-WAN and 480-LAN`
----
 ---
 ##### From here, it is now necessary to create new vSwitches for the 480-WAN and 480-LAN networks.
 ##### Using the Navigator column, select `Networking`. 
@@ -112,9 +100,7 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/portgroupassociate.JPG)
 
 ---
----
 ### `Deploying VyOS 1.3 Firewall Virtual Machine`
----
 ---
 ##### Select `Virtual Machines` in the Navigator column, and choose to `Create / Register VM`. The following options were specified during configuration.
 ##### 1) Select creation type: `Create a new virtual machine`
@@ -133,9 +119,7 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/vyosvmsettings.JPG)
 ##### Launch the VM.
 ---
----
 ### `Configuring VyOS 1.3`
----
 ---
 ##### Default login information is vyos:vyos.
 ##### Once inside, type `install image` and press enter.
@@ -193,9 +177,7 @@
 `vyos@vyos# save` 
 
 ---
----
 ### `Deploying xUbuntu WAN-based Virtual Machine`
----
 ---
 ##### Start this off the same way the VyOS virtual machine was launched, navigate to `Virtual Machines` and `Create / Register VM`.
 ##### The new VM is to be named `xubuntu-wan`, compatibility set `ESXi 6.7 virtual machine`, OS family `Linux` and OS version `Ubuntu Linux (64-bit)`.
@@ -217,9 +199,7 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/complete.JPG)
 ##### Restart as instructed before logging in.
 ---
----
 ### `Generalizing then Configuring Xubuntu virtual machine`
----
 ---
 ##### The first step I took after logging in was to launch terminal and install git. This was so I could pull a script off of github which should help make this virtual machine easily cloneable. 
 `sudo apt-get install git -y` \
