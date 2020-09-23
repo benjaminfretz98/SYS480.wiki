@@ -8,7 +8,7 @@
 ### Milestone-related information
 * [[SYS480-Network Diagram]]
 * [[SYS480-System-Inventory]]
-### Reflections and Notes
+### Reflections and notes
 * [[SYS480-Weekly-Reflections]]
 * [[SYS480-Tech-Journal]]
 ---
