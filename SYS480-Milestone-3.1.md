@@ -104,10 +104,16 @@
 ---
 ##### To first install, then configure a DHCP server scope, then authorize the server in AD, type:
 `Install-WindowsFeature -Name 'DHCP' -IncludeManagementTools` \
-`Add-DhcpServerV4Scope -Name "Pool1" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0` \
-`Add-DhcpServerInDC` \
-##### Notify Server Manager that the DHCP server has been configured
-`Set-ItemProperty -Path registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\ServerManager\Roles\12 -Name ConfigurationState -Value 2`
+`Add-DhcpServerV4Scope -Name "Workstations" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active` \
+`Set-DhcpServerV4OptionValue -OptionID 3 -Value 10.0.17.2 -ScopeID 10.0.17.0 -ComputerName dc.fretz.local` \
+`Set-DhcpServerV4Optionvalue -DnsDomain fretz.local -DnsServer 10.0.17.4`
+`Add-DhcpServerInDC`
+##### Notify Server Manager that the DHCP server has been configured, then restart the server.
+`Set-ItemProperty -Path registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\ServerManager\Roles\12 -Name ConfigurationState -Value 2` \
+`Restart-Service dhcpserver`
+
+---
+
 
 
 
