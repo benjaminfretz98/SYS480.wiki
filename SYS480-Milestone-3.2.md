@@ -23,7 +23,8 @@
 ##### 5) Set up appliance VM: `VM name: vCenter / Set root password: Ch@mpl@1n!20 / Next`
 ##### 6) Select deployment size: `Deployment size: Tiny / Storage size: Default / Next`
 ##### 7) Select datastore: `datastore2-super4 / Enable Thin Disk Mode / Next`
-##### 8) ![](https://github.com/benjaminfretz98/SYS480/blob/master/finalized.JPG)
+##### 8) All options in this step are highlighted below:
+![](https://github.com/benjaminfretz98/SYS480/blob/master/finalized.JPG)
 ##### 9) Ready to complete stage 1: `Finish`
 
 ---
