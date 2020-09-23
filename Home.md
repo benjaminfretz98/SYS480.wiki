@@ -5,10 +5,10 @@
 * [[SYS480-Milestone 1]]
 * [[SYS480-Milestone-3.1]]
 * [[SYS480-Milestone-3.2]]
-### Milestone-related information
+### Milestone-related Information
 * [[SYS480-Network Diagram]]
 * [[SYS480-System-Inventory]]
-### Reflections and notes
+### Reflections and Notes
 * [[SYS480-Weekly-Reflections]]
 * [[SYS480-Tech-Journal]]
 ---
