@@ -26,7 +26,13 @@
 ##### 8) All options in this step are highlighted below:
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/finalized.JPG)
 ##### 9) Ready to complete stage 1: `Finish`
-
+---
+##### If all goes well:
+![](https://github.com/benjaminfretz98/SYS480/blob/master/stage2.JPG)
+##### 2) Appliance configuration: `Time synchronization mode: Synchronize time with NTP servers / NTP servers: pool.ntp.org / SSH access: Disabled (Default) / Next`
+##### 3) SSO configuration - Create a new SSO domain: `SSO domain name: vsphere.local / SSO-username: administrator / SSO-password: Ch@mpl@1n!20 / Next`
+##### 4) Configure CEIP: `I didn't join the VMware CEIP either / Next'
+##### 5) Ready to complete / Finish'
 ---
 ### `t`
 ---
