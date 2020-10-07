@@ -31,4 +31,14 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/centos7.JPG)
 ##### In addition to setting a root password, create a `deployer` account with administrative privilege.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/centos8.JPG)
-
+##### After updates have concluded, select the Reboot button to finalize the installation.
+##### Once the box is up and running, log in using the root account and type:
+`yum -y update` \
+##### Once that process is complete, complete the process of system generalization for this Centos image. 
+##### Use the following commands:
+`yum clean all`
+`sys-unconfig`
+---
+###
+---
+#####
