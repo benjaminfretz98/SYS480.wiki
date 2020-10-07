@@ -33,11 +33,16 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/centos8.JPG)
 ##### After updates have concluded, select the Reboot button to finalize the installation.
 ##### Once the box is up and running, log in using the root account and type:
-`yum -y update` \
+`yum -y update`
 ##### Once that process is complete, complete the process of system generalization for this Centos image. 
 ##### Use the following commands:
-`yum clean all`
+`yum clean all` \
 `sys-unconfig`
+##### Once the CentOS VM is completely shutdown (confirm in vSphere Client) do the following things in order:
+* Edit settings > CD/DVD drive1 > Set it to `Client Device`
+* Take a snapshot of the VM while it is still shut down and name it "Base"
+##### After the snapshot has completed, open up the VM settings once more and switch the Network Adapter 1 from `VM Network` to `480-WAN`. This should be given an IP address automatically from the previously configured DHCP server on the DC.
+
 ---
 ###
 ---
