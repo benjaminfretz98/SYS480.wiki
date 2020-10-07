@@ -13,6 +13,22 @@
 ##### Use the following screenshots to guide the options you want to select. Things to pay close attention to are highlighted.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/centos1.JPG)
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/centos2.JPG)
-##### Initially we will configure the NIC with the `VM Network` but will later configure it to the `480-WAN`
+##### Initially we will configure the NIC with the `VM Network` but will later configure it to the `480-WAN`.
 ##### Ensure that both the original, and the new hard disk are thinly provisioned!
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/centos3.JPG)
+##### With those settings, go ahead and create this VM. Once it is created, navigate to vSphere using Ubuntu WAN and begin the CentOS installation process.
+---
+### `Installing CentOS-7`
+---
+##### Begin by launching the web console of the new box from vSphere. Once it is up, begin the installation process. Defaults work initially (language / keyboard)
+##### For the initial installation options, reference the following screenshots.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Centos4.JPG)
+##### Ensure you install it on smaller of the two hard disks - the larger hard disk will be for storing FOG images later on.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/centos5.JPG)
+##### Under the `Software Selection` option, ensure you have selected Infrastructure Server.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/centos6.JPG)
+##### Turn on networking if you want things to update during the installation process.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/centos7.JPG)
+##### In addition to setting a root password, create a `deployer` account with administrative privilege.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/centos8.JPG)
+
