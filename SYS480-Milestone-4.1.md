@@ -10,7 +10,9 @@
 ### `Creating CentOS Virtual Machine on ESXi`
 ---
 ##### Within the ESXi server, select the option to Create a new VM
-##### Use the following screenshots to guide the options you want to select. Things to pay close attention to are highlighted. Ensure that both the original, and the new hard disk are thinly provisioned!
+##### Use the following screenshots to guide the options you want to select. Things to pay close attention to are highlighted.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/centos1.JPG)
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/centos2.JPG)
+##### Initially we will configure the NIC with the `VM Network` but will later configure it to the `480-WAN`
+##### Ensure that both the original, and the new hard disk are thinly provisioned!
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/centos3.JPG)
