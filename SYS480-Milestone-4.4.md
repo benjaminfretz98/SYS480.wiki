@@ -57,9 +57,22 @@
 `Y` Encrypt connections with HTTPS \
 `N` Do NOT change the hostname \
 `Y` Continue with installation
+##### The installation will halt here, and the next steps are to enable certain services on fog's firewall as well as execute a permissions change on the /images directory. To begin, SSH into the Centos box from xubuntu-wan:
+`ssh bfretz@fog`
+##### execute the chown:
+`chown -R root:fogproject /imgages`
+##### add the following services to the firewall then reload it:
+`firewall-cmd --permanent --add-service=ftp --add-service=dhcpv6-client --add-service=mountd --add-service=mysql --add-service=nfs --add-service=proxy-dhcp --add-service=rpc-bind --add-service=ssh --add-service=tftp --add-service=https` \
+`firewall-cmd --reload`
+##### Once this is done, navigate to `https://fog/fog/management` in a browser on ubuntu-wan and hit install. Once this completes, return back to the CentOS terminal and hit `[Enter]`
+##### This will take a bit to finish installing FOG, but once it is done, return back to the web browser and login in order to change the default credentials.
+##### Once logged in successfully, you will be greeted with green storage nodes showing they are empty but ready for usage. Navigate to the 'Users' tab in the top menu bar, then select `List All Users` and select `Fog`. From here, click the `Change password` tab and set the password to a strong non-default password.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/changepass.JPG)
+
 ---
+### `Milestone 4.4 Deliverable Image - Successful FOG install`
+---
+![](https://github.com/benjaminfretz98/SYS480/blob/master/successfulfog.JPG)
 
-
-
-
+---
 
