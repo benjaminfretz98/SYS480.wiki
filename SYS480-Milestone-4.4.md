@@ -12,10 +12,10 @@
 * The configured centos options are all demonstrated in the following screenshot                               
   ![](https://github.com/benjaminfretz98/SYS480/blob/master/centos10.JPG)
 ---
-### `Creating DNS record for FOG`
+### `Creating DNS record for FOG on DC`
 ---
 ##### On the xubuntu-wan, ssh into the dc using `ssh bfretz-adm@dc` then run the following PowerShell command to add the DNS record
-![](https://github.com/benjaminfretz98/SYS480/blob/master/adddns.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/adddnsd.JPG)
 
 ---
 
