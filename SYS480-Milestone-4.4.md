@@ -51,7 +51,7 @@
 `N` Normal Server installation \
 `N` Do NOT change the network interface \
 `N` Do NOT set up a router address for the DHCP server \
-`N` Do NOT have DHCP handle DNS` \
+`N` Do NOT have DHCP handle DNS \
 `N` Do NOT use the FOG server for DHCP services \
 `N` Do NOT install additional language packs (internationalization support) \
 `Y` Encrypt connections with HTTPS \
