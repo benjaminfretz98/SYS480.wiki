@@ -11,6 +11,9 @@
 * Force BIOS setup `[X] During the next boot, force entry into the BIOS setup screen`
 ##### DO NOT turn the VM on once these settings have been set, rather switch focus to the Fog server
 ---
-### `Creating an image on the Fog server`
+### `Creating an image on the FOG server`
 ---
-#####
+##### Traverse to the FOG server at `https://fog/fog/management` - login with `fog:<password>`
+##### Click on the `Image Management` icon in the navigation bar, then select `Create New Image`, and use the following settings highlighted in the screenshot below:
+![](https://github.com/benjaminfretz98/SYS480/blob/master/fog2.JPG)
+##### Create the Image, then click `List All Images`, where you can see the newly created but empty ubuntu image.
