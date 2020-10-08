@@ -44,3 +44,4 @@
 ##### After the snapshot has completed, open up the VM settings once more and switch the Network Adapter 1 from `VM Network` to `480-WAN`. The box will be given an IP address automatically from the previously configured DHCP server on the DC.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/centos9.JPG)
 
+---
