@@ -30,3 +30,8 @@
 ##### Once that is done, type `mkdir /images`
 ##### Following the creation of that directory, type `nano /etc/fstab` and CAREFULLY add in the highlighted line in the screenshot below:
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/disks3.JPG)
+##### Finally - run the commands:
+`mount -a` \
+`mount`
+##### Success will show at the very bottom the drive successfully mounted on /images `/dev/sdb1 on /images type ext4`
+---
