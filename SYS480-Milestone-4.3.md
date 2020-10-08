@@ -33,4 +33,8 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/clone1.JPG)
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/clone2.JPG)
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/clone3.JPG)
+##### Once the highlighted options have been specified, continue with `Next` then `Finish` This will create a cloned unlinked CentOS VM.
+##### Continuing forward, the next step is to take a snapshot of the newly created UNLINKED CentOS VM and call it `Base`. This is important so if by accident this clone is launched into the running OS, it can be reverted back to the original pristine clone so children VM based off of this are not ruined.
+##### The final step in the process for this VM is to delete the no-longer necessary `centos.7.base.f20.linked` clone.
+
 
