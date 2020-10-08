@@ -33,5 +33,6 @@
 ##### Finally - run the commands:
 `mount -a` \
 `mount`
-##### Success will show at the very bottom the drive successfully mounted on /images `/dev/sdb1 on /images type ext4`
+##### Success will show at the very bottom the drive successfully mounted on /images 
+`/dev/sdb1 on /images type ext4`
 ---
