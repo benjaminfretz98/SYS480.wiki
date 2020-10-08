@@ -37,10 +37,11 @@
 ##### Continuing forward, the next step is to take a snapshot of the newly created UNLINKED CentOS VM and call it `Base`. This is important so if by accident this clone is launched into the running OS, it can be reverted back to the original pristine clone so children VM based off of this are not ruined.
 ##### The final step in the process for this VM is to delete the no-longer necessary `centos.7.base.f20.linked` clone.
 ---
-### `Repeat the process of creating a Linked then an Unlinked Clone with:
+### `Repeat the process of creating a Linked then an Unlinked Clone with:`
 * VyOS 1.3
 * Windows Server 2019 GUI
-* xubuntu-wan
+* xUbuntu 20.04
+##### Special Notes: It is only necessary to change the variables of `$basevm` as well as `$snapshot` to their respective file. All the other variables are the same throughout the creation of the different clones. Additionally, the `-Name` flag in the `$newvm` command needs to be changed accordingly.
 ---
 
 
