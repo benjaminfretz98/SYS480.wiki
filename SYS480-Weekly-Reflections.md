@@ -15,11 +15,11 @@
 ---
 ### Week 4 | `09/21 - 09/27`
 ---
-##### I didn't do much this week - I damaged my ECU tendon in my right hand pretty badly and had to be seen by UVM orthopedic upper extremities. While this seems very unrelated, this injury made doing school work super difficult so I spent a lot of time resting my hand or doing what I could that didn't involve much typing
+##### I didn't do much this week - I damaged my ECU tendon in my right hand pretty badly and had to be seen by UVM orthopedic upper extremities. While this seems very unrelated, this injury made doing school work super difficult so I spent a lot of time resting my hand or doing what I could that didn't involve much typing. On top of having a broken left wrist, I felt pretty useless this week.
 ---
 ### Week 5 | `09/28 - 10/04`
 ---
-##### This was an intense crunch because of my injury last week and the amount of work not only in this class but also in FOR-440 and SEC-335. It's all really fascinating and I like learning all these different sides of Cyber, Sysadmin, and Networking tech. I didn't run into any direct issues on this one as the videos are pretty comprehensive and what was left to use to figure out I either had already covered in my documentation previously or found online with little trouble.
+##### This was an intense crunch because of my injury last week and the amount of work not only in this class but also in FOR-440 and SEC-335. It's all really fascinating and I like learning all these different sides of Cyber, Sysadmin, and Networking tech. I didn't run into any direct issues on this one as the videos are pretty comprehensive and what was left to use to figure out I either had already covered in my documentation previously or found online with little trouble. I'd say I need to be better about not procrastinating but I feel the circumstances I was facing last week can be considered a fair excuse.
 ---
 ### Week 6 | `10/05 - 10/11`
 ---
