@@ -67,7 +67,9 @@
 ---
 ### `Milestone 4.5 Deliverable - FOG Capture of CentOS7`
 ---
-#####    
+##### Repeat the entire process laid out throughout this page (other than more DHCP Options)
+##### The only differences between the creation of this FOG image and the previous FOG image is everything relating to xubuntu in the instructions above should now be replaced with the respective centos7 names/files/os settings.
+
 ---
 
 
