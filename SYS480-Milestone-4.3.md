@@ -1,1 +1,23 @@
-t
+---
+# **`Milestone 4.3`**
+---
+### `Create a Base VMs Folder inside the vSphere Client`
+---
+![](https://github.com/benjaminfretz98/SYS480/blob/master/newtemplate.JPG) 
+##### Name this folder `BASE-VMS`
+---
+### ``
+---
+##### If no longer connected to the vcenter server, reconnect using the same command: `Connect-VIServer -Server vcenter.fretz.local`
+##### Once connected, the plan is to create a linked clone of the centos7 vm and place that clone within the newly created BASE-VMS folder.
+##### Run the following commands (also shown in the screenshot below) to set all the necessary powershell variables then complete the creation of the CentOS linked clone:
+`$basevm = Get-VM -Name "centos7.2003"` \
+`$snapshot = Get-Snapshot -VM $basevm -Name "Base"` \
+`$vmhost = Get-VMHost -Name super4.cyber.local` \
+`$dstore = Get-Datastore -Name datastore2-super4` \
+`$folder = Get-Folder -Name "BASE-VMS"
+##### Once all the necessary variables are populated, run the PowerCLI command to create the VM. 
+`$newvm = New-VM -Name "centos.7.base.f20.linked" -VM $basevm -LinkedClone -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $dstore -Location $folder
+![](https://github.com/benjaminfretz98/SYS480/blob/master/powercli2.JPG)
+##### If everything was done correctly, under the BASE-VMS folder in vSphere you should see the newly created linked clone.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/linkedclone1.JPG)
