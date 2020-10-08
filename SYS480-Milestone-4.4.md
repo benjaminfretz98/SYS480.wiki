@@ -35,4 +35,31 @@
 `mount`
 ##### Success will show at the very bottom the drive successfully mounted on /images 
 `/dev/sdb1 on /images type ext4`
+
 ---
+### `Installing Fog`
+---
+##### The first thing necessary is to install git using:
+`yum install git -y`
+##### Next create the directory `foginstall` underneath the named sudo user (bfretz) home directory, cd into the new directory, and clone the github repository for fog using the commands in the following screenshot:
+![](https://github.com/benjaminfretz98/SYS480/blob/master/fog1.JPG)
+##### After cloning, navigate to the directory `/foginstall/fogproject/bin` and run the bash installation script stored within using the following commands:
+`sudo ./installfog.sh` \
+`Y` Disable SELinux \
+`N` Do NOT disable the firewall \
+`[1]` RedHat \
+`N` Normal Server installation \
+`N` Do NOT change the network interface \
+`N` Do NOT set up a router address for the DHCP server \
+`N` Do NOT have DHCP handle DNS`
+`N` Do NOT use the FOG server for DHCP services \
+`N` Do NOT install additional language packs (internationalization support) \
+`Y` Encrypt connections with HTTPS \
+`N` Do NOT change the hostname \
+`Y` Continue with installation
+---
+
+
+
+
+
