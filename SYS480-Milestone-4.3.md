@@ -18,6 +18,8 @@
 `$folder = Get-Folder -Name "BASE-VMS"
 ##### Once all the necessary variables are populated, run the PowerCLI command to create the VM. 
 `$newvm = New-VM -Name "centos.7.base.f20.linked" -VM $basevm -LinkedClone -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $dstore -Location $folder
+##### Below is a screenshot depicting the process:
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/powercli2.JPG)
+---
 ##### If everything was done correctly, under the BASE-VMS folder in vSphere you should see the newly created linked clone.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/linkedclone1.JPG)
