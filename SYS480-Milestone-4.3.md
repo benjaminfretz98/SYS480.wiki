@@ -43,6 +43,8 @@
 * Windows Server 2019 GUI
 * xUbuntu 20.04
 ##### Special Notes: It is only necessary to change the variables of `$basevm` as well as `$snapshot` to their respective file. All the other variables are the same throughout the creation of the different clones. Additionally, the `-Name` flag in the `$newvm` command needs to be changed accordingly.
+##### Once complete with the other three VM cloning processes, the BASE-VMS folder looks like the screenshot below:
+![](https://github.com/benjaminfretz98/SYS480/blob/master/basevms.JPG)
 ---
 
 
