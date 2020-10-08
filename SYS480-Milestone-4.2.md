@@ -14,5 +14,5 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/powershell3.JPG)
 ##### If everything was configured correctly, typing the command `Connect-VIServer -Server vcenter.fretz.local` will connect you to the vSphere server, and after logging in with the proper credentials `administrator@vsphere.local:<password>`, you should be able to use `Get-VM` to list all the VMs currently on vCenter. (shown in the screenshot below)
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/powercli1.JPG)
+
 ---
-###
