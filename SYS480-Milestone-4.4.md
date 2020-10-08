@@ -18,5 +18,15 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/adddnsd.JPG)
 
 ---
-
-
+### `Configuring Disks`
+---
+##### To begin run the following commands:
+`fdisk -l` this will display the disks and partitions on the system. 
+##### We will be using the second disk `/dev/sdb` (the larger one) to store FOG images. Using the command `fdisk /dev/sdb` along with the following highlighted configuration options, configure the FOG disk.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/disks1.JPG)
+##### Running the command `fdisk -l` again should reveal the newly created Disk partition called `/dev/sdb1`
+##### Now we want to convert the new partition to ext4. Run the following highlighted command:
+![](https://github.com/benjaminfretz98/SYS480/blob/master/disks2.JPG)
+##### Once that is done, type `mkdir /images`
+##### Following the creation of that directory, type `nano /etc/fstab` and CAREFULLY add in the highlighted line in the screenshot below:
+![](https://github.com/benjaminfretz98/SYS480/blob/master/disks3.JPG)
