@@ -15,7 +15,8 @@
 `$snapshot = Get-Snapshot -VM $basevm -Name "Base"` \
 `$vmhost = Get-VMHost -Name super4.cyber.local` \
 `$dstore = Get-Datastore -Name datastore2-super4` \
-`$folder = Get-Folder -Name "BASE-VMS"
+`$folder = Get-Folder -Name "BASE-VMS"`
+
 ##### Once all the necessary variables are populated, run the PowerCLI command to create the VM. 
 `$newvm = New-VM -Name "centos.7.base.f20.linked" -VM $basevm -LinkedClone -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $dstore -Location $folder`
 ##### Below is a screenshot depicting the process:
