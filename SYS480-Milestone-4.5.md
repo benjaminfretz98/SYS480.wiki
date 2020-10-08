@@ -43,7 +43,7 @@
 ##### Go back to vSphere now and check one last time that the `xubuntu-fog-capture-target` is set to boot to BIOS on startup.
 ##### Turn on the VM
 ##### What should happen is the MAC address associated with the VM is associated in FOG and it should catch the DHCP request when the VM boots up and the FOG should capture the image of the box
-##### Navigate to the `Boot` tab again and make sure the boot option is still set to `Network boot from VMware VMXNET3`(it should be already). Press `[F10] to boot the box up, and FOG should start imaging this box.
+##### Navigate to the `Boot` tab again and make sure the boot option is still set to `Network boot from VMware VMXNET3`(it should be already). Press `[F10]` to boot the box up, and FOG should start imaging this box.
 ---
 ### `Deploy the newly captured FOG image to a new VM with no OS installed on it directly`
 ---
