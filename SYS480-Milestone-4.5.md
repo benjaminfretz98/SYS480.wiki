@@ -1,6 +1,12 @@
 ---
 # **`Milestone 4.5`**
 ---
+### `Add Options 66 and 67 to the DHCP manager on DC`
+---
+##### This is imperative for things to work properly later on:
+![](https://github.com/benjaminfretz98/SYS480/blob/master/6667populated.JPG)
+
+---
 ### `Create a xUbuntu linked clone and begin prepping for FOG image creation`
 ---
 ##### The first step of this is to create a linked clone of the xubuntu server. Do this using the same strategy used to initially create the linked clones which we turned into the Base VMs. Here is a screenshot depicting my process of adding this linked clone:
