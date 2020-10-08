@@ -21,5 +21,16 @@
 ##### Below is a screenshot depicting the process:
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/powercli2.JPG)
 ---
-##### If everything was done correctly, under the BASE-VMS folder in vSphere you should see the newly created linked clone.
+##### If everything was done correctly so far, under the BASE-VMS folder in vSphere you should see the newly entry in BASE-VMS.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/linkedclone1.JPG)
+##### As is, this linked clone will not function, and further configuration is necessary.
+---
+### Proper configuration for Linked Clone
+---
+##### Navigate to the newly created VM within the BASE-VMS folder - right click it and select `Clone to Virtual Machine`
+![](https://github.com/benjaminfretz98/SYS480/blob/master/linkedclone2.JPG)
+##### Refer to the following images for specific configuration settings:
+![](https://github.com/benjaminfretz98/SYS480/blob/master/clone1.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/clone2.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/clone3.JPG)
+
