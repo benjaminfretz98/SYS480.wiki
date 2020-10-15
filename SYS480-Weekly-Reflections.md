@@ -23,7 +23,7 @@
 ---
 ### Week 6 | `10/05 - 10/11`
 ---
-##### info
+##### I got nice and ahead this week like I intended on doing the few weeks prior to this. I began working on my scrip on Friday night and I pretty much finished it (minus some error handling and the regular clone option). This gave me such a comfortable amount of time to not think about it that I didn't think about it for too long until it was Wednesday. Then I had a ton of stuff again. Either way, I finished this milestone as well with a pretty solid script that I'm quite happy with. I really enjoy scripting and I like the creativity / satisfaction that comes along with it! I'm excited to see what everybody else has come up with and combining them together to make a high quality cloning script! 
 ---
 ### Week 7 | `10/12 - 10/18`
 ---
