@@ -15,3 +15,5 @@
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/identity.JPG)
 ##### The next thing to do is select `Single Sign On > Users and Groups`. Navigate to `Groups` and find `Administrator` and select it. Add members from `FRETZ.LOCAL` (*NOT* vsphere.local). Type in `Domain Admins` and click `Save`.
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/dadmin.JPG)
+##### To confirm that it works properly, log out and log back in using the Domain Admin account. This should succeed.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/bfret.JPG)
