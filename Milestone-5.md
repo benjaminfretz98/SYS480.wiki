@@ -14,3 +14,4 @@
 ##### Once this reboot is complete, navigate back to `Single Sign On > Configuration`, but select `Identity Sources` then `Add Identity Source`. Select the default `Active Directory (Windows Integrated Authentication)` and the domain should already be filled in. Make sure you `Use machine account` and click `Add`. Finally, select the circle to the left of the newly added Identity Source and select `Set as Default`.  
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/identity.JPG)
 ##### The next thing to do is select `Single Sign On > Users and Groups`. Navigate to `Groups` and find `Administrator` and select it. Add members from `FRETZ.LOCAL` (*NOT* vsphere.local). Type in `Domain Admins` and click `Save`.
+![](https://github.com/benjaminfretz98/SYS480/blob/master/dadmin.JPG)
