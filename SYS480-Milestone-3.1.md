@@ -23,7 +23,7 @@
 ##### Begin going through the Window installation, using a custom new installation and installing it on one of the two virtual hard disks associated with the box. 
 ##### The first important thing to note is when requested to pick an administrator password, **Do not enter one in*
 ##### To skip this step, alt-tab out of the VM and open the On-Screen Keyboard using the Windows search bar. 
-##### Within the virtual keyboard, press `CTRL` + `SHIFT` + `F3` ![](https://github.com/benjaminfretz98/SYS480/blob/master/on-screen-keyboard.JPG)
+##### Within the virtual keyboard, press `CTRL` + `SHIFT` + `F3` ![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/on-screen-keyboard.JPG)
 ##### Once the box automatically reboots, press 'Yes' if network discovery prompt appears. Do **NOT** press OK in the System Preparation Tool, just move it to the side.
 ##### Launch a command prompt and type `sconfig`
 ##### Change the time zone to Eastern Time (US and Canada), change `Windows Update Settings:` to (M)anual, Download and Install ALL Updates, and SKIP the Windows Activation. The box will likely reboot numerous times. Continue ignoring the System Preparations Tool and continue re-launching cmd and downloading/installing all updates until there are no more to install. 
@@ -55,7 +55,7 @@
 ---
 ##### Turn attention to the `System Preparation Tool 3.14` that was moved to the side when initially launching Windows Server 2019. Running this tool is the last step to readying the server for its generalized snapshot. 
 ##### Select the following options: Enter System Out-of-Box Experience (OOBE), Generalize, Shutdown
-![](https://github.com/benjaminfretz98/SYS480/blob/master/generalize.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/generalize.JPG)
 ##### After the intimidating error box pops up, reboot the box. The System Prep Tool will pop up again. Repeat this step, and this time the box should successfully generalize and shut down.
 ---
 ### `Domain Controller Networking / Hostname`
@@ -64,7 +64,7 @@
 ##### Boot up the box, select default language and create an admin password. Login to the box, launch command prompt and type `sconfig`
 ##### Press option `8) Network Settings` then select the only network adapter `1`. 
 ##### Assign the following networking information
-![](https://github.com/benjaminfretz98/SYS480/blob/master/nic.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/nic.JPG)
 ##### Once the IP address is set, you will be prompted for Network Discovery and select `Yes` to avoid a headache later on.
 ##### Return to the previous menu using option `4)`. Select option `2` to change the computer name. I changed mine to `dc`.
 ---
@@ -75,7 +75,7 @@
 `ssh bfretz-adm@10.0.17.4`
 ##### Confirm the connection with `(y)` then type in the password when prompted.
 ##### The terminal should change to a PowerShell shell meaning the connection was successful.
-![](https://github.com/benjaminfretz98/SYS480/blob/master/succes.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/succes.JPG)
 
 ---
 ### `Configuring ADDS and DNS using PowerShell`
@@ -94,10 +94,10 @@
 `Add-DnsServerPrimaryZone -NetworkID "<networkid/cidr>" -ReplicationScope "Forest"` \
 `Add-DnsServerResourceRecordA -Name <hostname> -ZoneName "<domain.local> -AllowUpdateAny -IPv4Address "<IPv4 Address> -TimeToLive 01:00:00 -CreatePTR`
 ##### The actual commands I ran for this specific setup are shown in the screenshot below.
-![](https://github.com/benjaminfretz98/SYS480/blob/master/largedns.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/largedns.JPG)
 ##### *Note - an error appeared because the forward resource record for dc already exists, I ran the command to create the associated reverse PTR record*
 ##### *Also note - change the DNS address on the ubuntu box from `10.0.17.2` to `10.0.17.4` and add `fretz.local` under 'Search Domain'*
-![](https://github.com/benjaminfretz98/SYS480/blob/master/newwwwdns.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/newwwwdns.JPG)
 
 ---
 ### `Configuring DHCP using PowerShell`
@@ -122,7 +122,7 @@
 ### `Enable RDP on Domain Controller`
 ---
 ##### SSH into the DC from Ubuntu and enable RDP using the following two commands:
-![](https://github.com/benjaminfretz98/SYS480/blob/master/rulefirewall1.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/rulefirewall1.JPG)
 ##### Once these two are run successfully, RDP should be possible from the ubuntu box.
 ---
 ##### This is the end of Milestone 3.1
