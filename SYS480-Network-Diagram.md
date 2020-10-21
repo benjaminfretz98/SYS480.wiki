@@ -1,1 +1,1 @@
-![](https://github.com/benjaminfretz98/SYS480/blob/master/SYS480NetworkDiagram-Class%20(1).png)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/SYS480NetworkDiagram-Class%20(1).png)
