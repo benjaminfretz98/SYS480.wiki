@@ -3,7 +3,7 @@
 ---
 ### `Create a Base VMs Folder inside the vSphere Client`
 ---
-![](https://github.com/benjaminfretz98/SYS480/blob/master/newtemplate.JPG) 
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/newtemplate.JPG) 
 ##### Name this folder `BASE-VMS`
 ---
 ### `Create a CentOS Base VM`
@@ -20,20 +20,20 @@
 ##### Once all the necessary variables are populated, run the PowerCLI command to create the VM. 
 `$newvm = New-VM -Name "centos.7.base.f20.linked" -VM $basevm -LinkedClone -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $dstore -Location $folder`
 ##### Below is a screenshot depicting the process:
-![](https://github.com/benjaminfretz98/SYS480/blob/master/powercli2.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/powercli2.JPG)
 ---
 ##### If everything was done correctly so far, under the BASE-VMS folder in vSphere you should see the newly entry in BASE-VMS.
-![](https://github.com/benjaminfretz98/SYS480/blob/master/linkedclone1.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/linkedclone1.JPG)
 ##### As is, this linked clone will not function, and further configuration is necessary.
 ---
 ### `Proper configuration to create an Unlinked Clone from the Linked Clone`
 ---
 ##### Navigate to the newly created VM within the BASE-VMS folder - right click it and select `Clone to Virtual Machine`
-![](https://github.com/benjaminfretz98/SYS480/blob/master/linkedclone2.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/linkedclone2.JPG)
 ##### Refer to the following images for specific configuration settings:
-![](https://github.com/benjaminfretz98/SYS480/blob/master/clone1.JPG)
-![](https://github.com/benjaminfretz98/SYS480/blob/master/clone2.JPG)
-![](https://github.com/benjaminfretz98/SYS480/blob/master/clone3.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/clone1.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/clone2.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/clone3.JPG)
 ##### Once the highlighted options have been specified, continue with `Next` then `Finish` This will create a cloned unlinked CentOS VM.
 ##### Continuing forward, the next step is to take a snapshot of the newly created UNLINKED CentOS VM and call it `Base`. This is important so if by accident this clone is launched into the running OS, it can be reverted back to the original pristine clone so children VM based off of this are not ruined.
 ##### The final step in the process for this VM is to delete the no-longer necessary `centos.7.base.f20.linked` clone.
@@ -44,7 +44,7 @@
 * xUbuntu 20.04
 ##### Special Notes: It is only necessary to change the variables of `$basevm` as well as `$snapshot` to their respective file. All the other variables are the same throughout the creation of the different clones. Additionally, the `-Name` flag in the `$newvm` command needs to be changed accordingly.
 ##### Once complete with the other three VM cloning processes, the BASE-VMS folder looks like the screenshot below:
-![](https://github.com/benjaminfretz98/SYS480/blob/master/basevms.JPG)
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/basevms.JPG)
 ---
 
 
