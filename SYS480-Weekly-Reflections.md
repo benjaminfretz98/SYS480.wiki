@@ -27,7 +27,7 @@
 ---
 ### Week 7 | `10/12 - 10/18`
 ---
-##### info
+##### Week 7 was super cool. We used the script which we wrote last week and built upon it using json reading and added many neat functions within an additional script named utility.ps1. I think I had a breakthrough of understanding this week regarding functions - in my original version of cloner.ps1 (order66.ps1), I built my script out of trees of if statements, making it difficult to utilize a function in more than one spot due to the exit of said function calling another function (etc.). This week I focused on cleaning my cloner script and generalizing some of the functions like error handling and simplifying some variables. In addition, creating the utility functions which intake parameters is REALLY cool and I like that I can essentially create my own commands within PowerShell. Ansible is always fun!
 ---
 ### Week 8 | `10/19 - 10/25`
 ---
