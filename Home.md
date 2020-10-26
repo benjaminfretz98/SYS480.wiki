@@ -16,6 +16,8 @@
 ---
 * [[SYS480 Milestone 5]]
 ---
+* [[SYS480 Milestone 6]]
+
 ### Milestone-related Information
 * [[SYS480 Network Diagram]]
 * [[SYS480 System Inventory]]
