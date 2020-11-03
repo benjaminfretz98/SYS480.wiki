@@ -10,7 +10,7 @@
 * Ansible playbook pushing SSH keys and passwordless login/sudo for a specific user.
 * Ansible playbook reconfiguring centos and ubuntu servers from DHCP IPv4 address to static IPv4 addresses.
 ---
-### 'Deploy VMs using Util Function`
+### `Deploy VMs using Util Function`
 ---
 [Utility Script](https://github.com/benjaminfretz98/SYS480/blob/master/480/scripts/utility.ps1)
 ##### Using the function "deployVM" in the utility script linked above, I typed the following commands to deploy the machines:
@@ -27,14 +27,21 @@
 ### `Ansible Ansible Ansible`
 ---
 ##### All ansible inventory files, playbooks, and jinja templates can be found [here](https://github.com/benjaminfretz98/SYS480/tree/master/480/ansible).
-##### Here are the links to the inventory files used throughout this milestone:
+##### Here are the links to the `inventory files` used throughout this milestone:
 * [ansible_provision_7.txt](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/ansible_provision_7.txt)
 * [ansible_provision_7_networking.txt](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/ansible_provision_7_networking.txt)
-##### Here are the links to the ansible-playbooks used throughout this milestone:
+##### Here are the links to the `ansible-playbooks` used throughout this milestone:
 * [push_public_key.yml](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/push_public_key.yml)
 * [centos-networking.yml](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/centos-networking.yml)
 * [ubuntu-networking.yml](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/ubuntu-networking.yml)
-##### Here are the links to the jinja templates used throughout this milestone:
+##### Here are the links to the `jinja templates` used throughout this milestone:
 * [files/centos/ifcfg-script.j2](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/files/centos/ifcfg-script.j2)
 * [files/ubuntu/ifcfg-script.j2](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/files/ubuntu/ifcfg-script.j2)
 ---
+### `Using ansible to deploy SSH keys and passwordless login/sudo to both ubuntu and centos servers`
+---
+##### In [ansible_provision_7.txt](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/ansible_provision_7.txt), both groups of centos and ubuntu are listed as children of the linux group, making it possible to run this against both OS in one fell swoop.
+`ansible linux_server -m ping -i ansible_provision_7.txt -u deployer --ask-pass`
+##### Once that command is run (you must be within the correct directory to access all these files), the playbook should successfully run.
+
+
