@@ -38,10 +38,31 @@
 * [files/centos/ifcfg-script.j2](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/files/centos/ifcfg-script.j2)
 * [files/ubuntu/ifcfg-script.j2](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/files/ubuntu/ifcfg-script.j2)
 ---
+### `Ansible ping to hosts`
+---
+##### Run the following command using the [ansible_provision_7.txt](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/ansible_provision_7.txt) inventory file and the ansible module of ping.
+`ansible linux_server -m ping -i ansible_provision_7.txt -u deployer --ask-pass`
+##### This should send the ansible ping to both groups contained within [linux_server] in the inventory file (ubuntu_server and centos_server).
+
+---
+### `Generating SSH Key to push`
+---
+##### Pretty simple to generate this:
+`ssh-keygen -t rsa`
+##### To then ensure this key is being used when running ansible, add it to your ssh-agent with the following two commands:
+`eval $(ssh-agent)` \
+`ssh-add`
+##### This should be good to go - if ansible works with this but eventually errors out for seemingly no reason, rerun these two commands above`
+---
 ### `Using ansible to deploy SSH keys and passwordless login/sudo to both ubuntu and centos servers`
 ---
 ##### In [ansible_provision_7.txt](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/ansible_provision_7.txt), both groups of centos and ubuntu are listed as children of the linux group, making it possible to run this against both OS in one fell swoop.
-`ansible linux_server -m ping -i ansible_provision_7.txt -u deployer --ask-pass`
+`ansible-playbook -i ansible_provision_7.txt -u deployer -K --ask-pass push_public_key.yml`
 ##### Once that command is run (you must be within the correct directory to access all these files), the playbook should successfully run.
+##### To test this, simply ssh into any of the above boxes with the deployer user. This should not prompt for a password, and once on the box, `sudo -i` shouldn't either.
+---
+### `Static networking`
+---
+##### The final part of this milestone was to change the host IP addresses from DHCP to static addresses utilizing the [ansible_provision_7_networking.txt](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/ansible_provision_7_networking.txt) inventory file and the two jinja templates for [centos](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/files/centos/ifcfg-script.j2) and [ubuntu](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/files/ubuntu/ifcfg-script.j2)
 
 
