@@ -63,6 +63,16 @@
 ---
 ### `Static networking`
 ---
-##### The final part of this milestone was to change the host IP addresses from DHCP to static addresses utilizing the [ansible_provision_7_networking.txt](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/ansible_provision_7_networking.txt) inventory file and the two jinja templates for [centos](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/files/centos/ifcfg-script.j2) and [ubuntu](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/files/ubuntu/ifcfg-script.j2)
+##### The final part of this milestone was to change the host IP addresses from DHCP to static addresses utilizing the [ansible_provision_7_networking.txt](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/ansible_provision_7_networking.txt) inventory file and the two jinja templates for [centos](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/files/centos/ifcfg-script.j2) and [ubuntu](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/files/ubuntu/ifcfg-script.j2). These jinja templates are being called within the respective OS playbooks [centos-networking.yml](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/centos-networking.yml) and [ubuntu-networking.yml](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/ubuntu-networking.yml)
+##### Before this will work successfully, you must ensure that the DHCP IP addresses are accurate within the inventory file and you need to have specified the corresponding new static IP addresses. Once the files have been updated properly, run the following commands:
+`ansible-playbook -i ansible_provision_7_networking.txt centos-networking-yml` \
+`ansible-playbook -i ansible_provision_7_networking.txt ubuntu-networking-yml`
+##### If nothing errors out, give the boxes a few minutes to figure it out (take on the new addresses and reboot). I had to manually reboot two of the centos boxes a second time because it seems they had hung.
+##### To confirm that this playbook executed successfully, run the `dynamicIp` utility function to grab the new addresses from the boxes and display them in the CLI.
+`dynamicIp centos-*` \
+`dynamicIp ubuntu-*`
+
+---
+
 
 
