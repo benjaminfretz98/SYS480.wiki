@@ -15,7 +15,7 @@
 ---
 ##### This script is where I really think I learned a lot this week. I began writing the entire script in similar fashion to the menu-based cloner script I had initially written, but after realizing how tedious and time consuming all of that error handling and if else statement generation would be, I restarted my script as you intended us to write it. This script contains many useful functions which can be independently called and filled with parameters. I had not used this functionality in PowerShell before, and it has opened my eyes to so many new possibilities with PowerShell.
 ---
-### 'Configuration Commands (that went into the above scripts)`
+### `Configuration Commands (that went into the above scripts)`
 ---
 ##### Create a new Virtual Switch and assign it a Port Group
 `$vsn = "<new virtual network name>"` \
