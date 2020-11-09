@@ -1,9 +1,15 @@
 ---
 # **`Milestone 8`**
 ---
+### `Prerequisites`
+---
+##### 1.) Create three base VMs (Windows Server 2019 - Core and GUI, and Windows 10 LTSC)
+##### 2.) Follow Sysprep steps laid out [here](https://github.com/benjaminfretz98/SYS480/wiki/SYS480-Milestone-3.1#deploy-local-admin-user) to create these boxes
+---
 ### `Overview`
 ---
 ##### `This milestone had the following goals in mind:`
+##### Milestone goals:
 ##### 1) Deploy clone of Windows Server Core VM and using different ansible playbooks network it then configure it as a domain controller using ansible
 ##### 2) Using Ansible, create a hierarchy of custom AD organizational units on the new domain controller 
 ##### 3) Deploy clone of Windows Server GUI and using different ansible playbooks network it then join it to the domain as a GUI management server
@@ -28,6 +34,43 @@
 * [dhcp-to-static.ps1.j2](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/files/windows/dhcp-to-static.ps1.j2)
 * [organizational-units.ps1.j2](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/files/windows/organizational-units.ps1.j2)
 ---
+### `Milestone 8.1`
+---
+##### The first thing I did was deploy the clone of dc-blue4 using my utility function [deployVM](https://github.com/benjaminfretz98/SYS480/blob/master/480/scripts/utility.ps1)
+##### I made sure this did not turn on at deployment. I then used another utility function I created called `getMac` to grab dc-blue4's MAC address, then statically mapped an IP address for the box in the VYOS firewall using ansible:
+`getMac dc-blue4` \
+`ansible-playbook -i ansible_provision_8.txt -u vyos --ask-pass vyos-static-mapping.yml`
+##### Once the static map was created, then I powered on dc-blue4 and let it grab the dhcp address. SSH should be possible if sysprep was done correctly, so next we want to change the IP from DHCP provisioned to a static address. Ensure dc-blue4 and it's IP are in the ansible inventory, and the correct group and variables are being called in the playbook / jinja template.
+`ansible-playbook -i ansible_production_8.txt --ask-pass windows-networking.yml`
+##### Once playbook has completed, test with an SSH back into the box confirming that DHCP is now disabled.
+##### If playbook has successfully executed, now it is time to create the new forest with another ansible playbook
+`ansible-playbook -i ansible_production_8.txt --ask-pass windows-domain.yml`
+##### Once this is completed and the box has rebooted, SSH in now using `deployer@blue4@10.0.5.5`. If it all went well, a whoami and hostname should show that I am now part of blue4.local domain.
+---
+### `Milestone 8.2`
+---
+##### In this part of the milestone we use ansible to create numerous AD organizational units using the following:
+* [ansible_production_8.txt](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/ansible_production_8.txt)
+* [windows-organizational-units.yml](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/windows-organizational-units.yml)
+* [organizational-units.ps1.j2](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/files/windows/organizational-units.ps1.j2)
 
-##### 1.) Create three base VMs (Windows Server 2019 - Core and GUI, and Windows 10 LTSC)
-##### 2.) Follow Sysprep steps laid out [here](https://github.com/benjaminfretz98/SYS480/wiki/SYS480-Milestone-3.1#deploy-local-admin-user) to create these boxes
+`ansible-playbook -i ansible_production_8.txt --ask-pass windows-organizational-units.yml`
+##### The playbook references the jinja template `organizational-units.ps1.j2`
+---
+### `Milestone 8.3`
+---
+##### This part of the milestone is very similar to Milestone 8.1 except for a few key differences:
+* Rather than deploying Windows Server 2019 Core, we are deploying a cloned Windows Server 2019 GUI and naming it `neilyoung-blue4`
+* Rather than using windows-domain.yml to create a new domain, we use domain-joiner.yml to join to the existing blue4.local
+* Within domain-joiner.yml, make sure to specify the domain OU you want this box to be contained within
+
+##### The first thing I did was deploy the clone of neilyoung-blue4 using my utility function [deployVM](https://github.com/benjaminfretz98/SYS480/blob/master/480/scripts/utility.ps1)
+##### I made sure this did not turn on at deployment. I then used another utility function I created called `getMac` to grab neilyoung-blue4's MAC address, then statically mapped an IP address for the box in the VYOS firewall using ansible:
+`getMac neilyoung-blue4` \
+`ansible-playbook -i ansible_provision_8.txt -u vyos --ask-pass vyos-static-mapping.yml`
+##### Once the static map was created, then I powered on neilyoung-blue4 and let it grab the dhcp address. SSH should be possible if sysprep was done correctly, so next we want to change the IP from DHCP provisioned to a static address. Ensure neilyoung-blue4 and it's IP are in the ansible inventory, and the correct group and variables are being called in the playbook / jinja template.
+`ansible-playbook -i ansible_production_8.txt --ask-pass windows-networking.yml`
+##### Once playbook has completed, test with an SSH back into the box confirming that DHCP is now disabled.
+##### If playbook has successfully executed, now it is time to join the existing domain with another ansible playbook
+`ansible-playbook -i ansible_production_8.txt --ask-pass domain-joiner.yml`
+##### Once this is completed and the box has rebooted, SSH in now using `deployer@blue4@10.0.5.6`. If it all went well, a whoami and hostname should show that I am now part of blue4.local domain.
