@@ -34,6 +34,10 @@
 ##### To deploy a local admin user, launch PowerShell as an administrator and run the following commands.
 ##### `New-LocalUser -Name <username>`
 ##### `Add-LocalGroupMember -Group 'Administrators' -Member 'bfretz-adm'`
+##### Also create a deployer admin user with a password that DOES NOT EXPIRE
+##### `New-LocalUser -Name deployer -Description deployer -FullName deployer -PasswordNeverExpires`
+##### `Add-LocalGroupMember -Group Administrators -Member deployer`
+
 ---
 ### `Installing OpenSSH Server / Defaulting SSH into PowerShell`
 ---
