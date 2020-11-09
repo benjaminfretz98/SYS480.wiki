@@ -74,3 +74,28 @@
 ##### If playbook has successfully executed, now it is time to join the existing domain with another ansible playbook
 `ansible-playbook -i ansible_production_8.txt --ask-pass domain-joiner.yml`
 ##### Once this is completed and the box has rebooted, SSH in now using `deployer@blue4@10.0.5.6`. If it all went well, a whoami and hostname should show that I am now part of blue4.local domain.
+---
+### `Milestone 8.4`
+---
+##### This part of the milestone we will deploy two workstations from the Windows 10 LTSC Base VM, again using the [deployVM](https://github.com/benjaminfretz98/SYS480/blob/master/480/scripts/utility.ps1) function.
+##### Once the two of them are deployed, use the utility function [dynamicIp](https://github.com/benjaminfretz98/SYS480/blob/master/480/scripts/utility.ps1) to grab the two DHCP addresses of these boxes
+`dynamicIp workstation-*`
+##### Add these DHCP address into the inventory file under the appropriate group and ensure necessary vars are contained within the file as well (dns server, ansible_user, etc)
+##### Once the inventory file is populated with these addresses and hostnames, ensure the domain-joiner playbook is now pointing towards the inventory file group which these workstations are contained in (windows_workstation) then run the playbook to join both boxes to blue4.local
+`ansible-playbook -i ansible_production_8.txt --ask-pass domain-joiner.yml`
+##### Once successful, SSH into one of the boxes using domain credentials to ensure proper domain join.
+`ssh deployer@blue4@10.0.5.78`
+##### Next step is to use ansible to install numerous pieces of software onto these workstations with chocolatey
+`ansible-playbook -i ansible_production_8.txt --ask-pass windows-software.yml`
+##### To confirm this worked, on the workstation type in:
+`choco list --localonly`
+##### If it can't find the command, reboot the box and try again :)
+---
+### `Milestone 8.5`
+---
+##### In this milestone we change the windows power mode to "High performance" then enable rdp with two separate playbooks.
+`ansible-playbook -i ansible_production_8.txt --ask-pass power.yml`
+##### To test this success type `powercfg -list`
+##### Then run playbook to enable rdp
+`ansible-playbook -i ansible_production_8.txt --ask-pass rdp.yml`
+##### To test this, go to xubuntu-wan, open Remmina and try to login as a domain ADMINISTRATOR and it will work!
