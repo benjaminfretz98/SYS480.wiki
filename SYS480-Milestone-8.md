@@ -11,7 +11,7 @@
 ---
 ### `Ansible Ansible Ansible`
 ---
-##### `Listed below are all the ansible inventory files, playbooks, and jinja templates that were used throughout the milestone:`
+##### `Listed below are all the ansible inventory files, playbooks, and jinja templates used throughout this milestone:`
 ##### `Ansible Inventory Files`
 * [ansible_provision_8.txt](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/ansible_provision_8.txt) is the original inventory file I used before creating the hierarchy
 * [ansible_production_8.txt](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/ansible_production_8.txt) is the inventory file I used throughout most of the milestone, making small changes as I went
