@@ -61,6 +61,11 @@
 ##### Select the following options: Enter System Out-of-Box Experience (OOBE), Generalize, Shutdown
 ![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/generalize.JPG)
 ##### After the intimidating error box pops up, reboot the box. The System Prep Tool will pop up again. Repeat this step, and this time the box should successfully generalize and shut down.
+##### To skip the annoying part at the beginning of launching a new box from one of the base vms, push the "unattend.xml" file when generalizing
+`wget https://raw.githubusercontent.com/gmcyber/480share/master/unattend.xml -outfile unattend.xml` \
+`C:\Windows\System32\Sysprep` \
+`./sysprep.exe /generalize /oobe /shutdown /unattend:unattend.xml`
+
 ---
 ### `Domain Controller Networking / Hostname`
 ---
