@@ -35,5 +35,7 @@
 ---
 ### Week 9 | `10/26 - 11/2`
 ---
-##### info
+##### Well I caught up, only at the cost of not sleeping* this weekend and missing an assignment in FOR440, but now I will do that assignment and ideally finish it only a day late. This milestone was neat and there are a lot of moving parts. I found that the most difficulty I had was with the boxes not having enough RAM and CPU, and they kept timing out during some ansible playbook run attempts. I also spent a good few hours trying to debug an error I was having with my windows-networking.yml playbook, only to realize I was missing a | after the final win_shell task to run the script. Whoops. Now I'll definitely never forget that darn pipe again when I am making playbooks in the future. The other issue I had a lot was with winchocolatey installing software on the workstations. The playbook I have is correct from what I can tell, and it has run successfully, but it will only run successfully once until the winchocolatey server blocks the IP addresses for an hour for making too many requests (error 429). I was unable to figure out how to stop this error, and I feel like there MUST be a way. I know you can internalize all of the pieces of software, but I don't think it is necessary and I think it was probably occurring because it was so many pieces of software and maybe the IP address that chocolatey was blocking was not my specific IP addresses, rather the IP address of the cyber.local default gateway. This is also a guess and I will most likely be asking you about it if you don't mention it next class. 
+
+*2 hours a night - it is what it is
 ---
