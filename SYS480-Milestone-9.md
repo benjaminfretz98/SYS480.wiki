@@ -27,3 +27,5 @@ To do the above, use the command `./pw.sh files/test-users.csv > files/test-user
 ##### To run the playbook (which calls the jinja template) against the inventory file, run the command below
 `ansible-playbook -i ansible_production_9.txt -u Administrator@blue4.local --ask-pass windows-security-groups-and-users.yml`
 ##### Note, for this to work properly the ansible user contacting the domain controller must be a domain ADMIN. Deployer is a Domain User, so the Administrator account needed to be called here.
+
+---
