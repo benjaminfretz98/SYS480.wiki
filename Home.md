@@ -1,6 +1,6 @@
 ---
-## **SYS480** - Advanced Topics in Networking
-
+### **SYS480** - Advanced Topics in Networking
+---
 ### `Milestones`
 ---
 * [[SYS480 Milestone 9]]
