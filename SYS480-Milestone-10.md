@@ -46,7 +46,7 @@ Test that AWS CLI client has been configured properly with the following command
 `aws sts get-caller-identity`
 
 ---
-### Use AWS CLI to push key-pair created earlier to AWS
+### `Use AWS CLI to push key-pair created earlier to AWS`
 ---
 You can test this (and any other command with AWS) using the `--dry-run` flag \
 `aws ec2 import-key-pair --key-name "key-name" --public-key-material fileb://~/.ssh/"key-name".pub --dry-run` 
@@ -57,3 +57,41 @@ The above command is what is used to push a public key to AWS using AWS CLI, to 
 If this does not work properly, consult the official AWS documentation linked [here](https://docs.aws.amazon.com/cli/latest/reference/ec2/import-key-pair.html).
 
 ---
+### `Use AWS CLI to create an AWS Security Group`
+---
+This is also one command \
+`aws ec2 create-security-group --group-name 480SecurityGroup --description "Courtesy of AWS-CLI" --dry-run`
+
+Run it for real \
+`aws ec2 create-security-group --group-name 480SecurityGroup --description "Courtesy of AWS-CLI" `
+
+---
+### `Create rules within the new Security Group using the function "authorize-security-group-ingress" `
+---
+Create rules allowing inbound traffic on ports 22 and 443 \
+`aws ec2 authorize-security-group-ingress --group-id (Security Group ID for 480SecurityGroup) --protocol tcp --port 443 --cidr 0.0.0.0/0` \
+`aws ec2 authorize-security-group-ingress --group-id (Security Group ID for 480SecurityGroup) --protocol tcp --port 22 --cidr 0.0.0.0/0`
+
+---
+### `View information about existing VPC (won't always be one, AWSEducate already had a large VPC provisioned for the school)`
+---
+`aws ec2 describe-vpcs` \
+`aws ec2 describe-subnets` (Grab the "SubnetID" and "VpcId" values you want to use when deploying the EC2 AWS instance to in the next step)
+
+---
+### `Launch an EC2 Instance using the AWS CLI`
+---
+First, pick the AMI (Amazon Machine Image). In this case we chose an Ubuntu 20.04 LTS FREE tier AMI (`ami-0885b1f6bd170450c`). You can find the AMI from the AWS Create an Instance webpage.
+
+To launch the instance, run the following command \
+![](https://github.com/benjaminfretz98/SYS480/blob/master/Screenshots/aws5.JPG) \
+`--image-id` utilizes the AMI value grabbed above \
+`--instance-type` specifies... the instance type \
+`--count` specifies the number of instances to deploy \
+`--subnet-id` utilizes the SubnetID grabbed above \
+`--key-name` utilizes the "Key-Name" referenced throughout this milestone, the one that was imported into AWS \
+`--security-group-ids` specifies the security group that will control this instance \
+**This should succeed and a new instance should be viewable under your AWS EC2 instances dashboard**
+
+---
+
