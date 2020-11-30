@@ -123,7 +123,7 @@ This worked, so then I ran the playbook installing and starting NGINX \
 Test that this was successful by running a curl against the new webpage \
 `curl http://ec2-18.207.226.114.compute-1.amazonaws.com | grep -i Welcome`
 
-If it is inaccessible make sure you created the security group rule allowing traffic on tcp/80.
+*If it is inaccessible make sure you created the security group rule allowing traffic on tcp/80.*
 
 **This is the end of Milestone 10**
 
