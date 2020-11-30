@@ -39,8 +39,8 @@
 ---
 ### Week 10 | `11/3 - 11/9`
 ---
-##### Nothing happened this week. I had caught up last week. I caught up in my other classes this week.
----
-### Week 11 | `11/10 - 11/16`
----
 ##### This week was a relief. It was still very interesting to use the CSV file and randomly generate the passwords. I didn't run into any substantial troubles other than the simple syntax errors within my playbook and jinja template.
+---
+### Weeks 11 & 12 | `11/10 - 11/28`
+---
+##### This milestone we began to use AWS. The biggest issue I ran into when completing this milestone was getting my AWS account suspended by failing to login too many times. I never changed my password so the only thing I can guess that happened was trying to login into my AWS console not using the redirection from AWSEducate. Once this was sorted, the process was quite intuitive (especially after all the PowerCLI) to call and manipulate the instance and other AWS variables. I was unable to get the free domain website working but I did use a Google Domain which I own to redirect to my AWS instance. I have not yet figured out how to actually just create a record stating that that AWS instance has the public name of "Gabenplease.com" (my google domain), but I was able to get this partially working - I demonstrated this at the very end of my 10.2 video.
