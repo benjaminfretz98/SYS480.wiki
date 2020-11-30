@@ -3,6 +3,8 @@
 ---
 ### `Milestones`
 ---
+* [[SYS480 Milestone 10]]
+---
 * [[SYS480 Milestone 9]]
 ---
 * [[SYS480 Milestone 8]]
