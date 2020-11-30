@@ -94,4 +94,21 @@ To launch the instance, run the following command \
 **This should succeed and a new instance should be viewable under your AWS EC2 instances dashboard**
 
 ---
+### `Grab AWS instances information including public DNS address`
+---
+`aws ec2 describe-instances` \
+This will display an array of arrays containing various pieces of information about your EC2 instances
 
+To query a specific array value within this use the `--query` flag \
+`aws ec2 describe-instances --query 'Reservations[].Instances[].PublicDnsName' `
+
+---
+### `Test SSH capabilities using public DNS name`
+---
+`ssh -i .ssh/"Key-Name" ubuntu@ec2-18-207-226-114.compute-1.amazonaws.com`
+
+---
+### `Ansible with AWS`
+---
+* I created [this](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/ansible_aws.txt) inventory file containing the ec2 instance public dns name:
+* I created [this](https://github.com/benjaminfretz98/SYS480/blob/master/480/ansible/nginx.yml) playbook to install nginx
