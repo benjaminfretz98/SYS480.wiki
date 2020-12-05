@@ -47,3 +47,13 @@ Finally, we run some commands to download docker-compose, give it executable per
 ---
 ### `SSHFS`
 ---
+SSHFS is a tool that allows for the modification of files located on remote servers by mounting them locally. In this situation, my remote server is super4, and my local server is ubuntu 20.04
+* To install it on Ubuntu, type `apt-get install sshfs`
+
+Consider the following: I have an Ubuntu 20.04 box with Visual Studio Code on it. I want to use Visual Studio Code to open and modify files which are stored on a remote server. To do this, you must do the following:
+* Decide the directory you want to access on the remote server... example: `/home/bfretz/SYS480/480/docker`
+* `mkdir super4-mount` Make a directory as a regularly permissioned user locally which you will use as a mount directory.
+* `sshfs bfretz@super4:SYS480/480/docker super4-mount` Use sshfs to connect to the remote server. It will start searching in the root directory of the user you specify. In this case, it starts searching in `/home/bfretz`. This is why it does not need to be included in the sshfs command. Specifying `super4-mount` will create the association of where you want to be able to access the remote directory. 
+* `echo sshfs-test > super4-mount/test-remote` This is run on the local machine, but it will create a file on the remote computer in `/home/bfretz/SYS480/480/docker` called `test-remote` containing the string "sshfs-test". Pretty neat!
+
+With this working, you are able to open Visual Studio Code (or whatever other application) and open the mounted folder `super4-mount`. You can edit and save files and it will automatically update to the remote server.
