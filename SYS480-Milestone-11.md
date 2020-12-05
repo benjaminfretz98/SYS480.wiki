@@ -1,5 +1,5 @@
 ---
-# **`Milestone 10`**
+# **`Milestone 11`**
 ---
 ### `Overview`
 ---
@@ -24,7 +24,7 @@ I also did this with ansible. The playbook [ubuntu-networking.yml](https://githu
 ---
 ### `Docker`
 ---
-The process for installing Docker is covered in depth here: https://docs.docker.com/engine/install/ubuntu \
+The process for installing docker is covered in depth here: https://docs.docker.com/engine/install/ubuntu \
 Below I have listed the commands which I used to install docker and docker-compose. To start, add and install the repository:
 * `sudo apt-get update`
 * `sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common`
@@ -32,12 +32,17 @@ Below I have listed the commands which I used to install docker and docker-compo
 * `sudo apt-key fingerprint 0EBFCD88`
 * `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"`
 
-Next we download Docker itself:
+Next we download docker itself:
 * `sudo apt-get update`
 * `sudo apt-get install docker-ce docker-ce-cli containerd.io`
 
-Test that Docker installed successfully by running:
+Test that docker installed successfully by running:
 * `sudo docker run hello-world`
+
+Finally, we run some commands to download docker-compose, give it executable permissions, then test and see if it works by checking the version:
+* `sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+* `chmod +x /usr/local/bin/docker-compose`
+* `docker-compose -v`
 
 ---
 ### `SSHFS`
