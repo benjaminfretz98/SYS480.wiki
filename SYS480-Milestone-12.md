@@ -104,7 +104,7 @@ You can test how this works by going back to the bind-mount directory on the doc
 
 Once this works, I created this [docker-compose.yml](https://github.com/benjaminfretz98/SYS480/blob/master/480/docker/docker-compose.yml) file to launch a docker nginx container and utilize a bind-mount for its root html directory. This compose file mounts nginx to port 8080 externally, so that is how we will be able to reach it.
 
-Test by browsing to http://super4:8080 then ensure the bind-mount will live update the homepage with a simple echo on the docker controller
-* `echo test-nginx >> index.html`
+Test by browsing to http://super4:8080 then ensure the bind-mount will live update the nginx homepage and the previously created apache with a simple echo on the docker controller to the file
+* `echo test-nginx-and-apache >> index.html`
 
 This is the end of Milestone 12. 
