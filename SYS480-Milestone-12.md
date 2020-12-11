@@ -67,4 +67,44 @@ Now we create a new virtual network and run two docker containers (one wordpress
 ---
 ### `Docker-Compose`
 ---
-Once the above wordpress/mysql step worked properly, delete both instances and convert those two commands into a docker-compose.yml file. The file I used can be found here
+Once the above wordpress/mysql step worked properly, delete both instances and convert those two commands into a docker-compose.yml file. The file I used can be found [here](https://github.com/benjaminfretz98/SYS480/blob/master/480/docker/docker-compose.mysql-wp.yml).
+* `docker container rm -f mysql1 wp1` to delete both containers
+* `docker system prune -a` to clean the system
+* `docker version` to find the version of docker-compose you should use
+* `docker-compose up -d` should utilize the docker compose file (so long you are in the same directory as it) to recreate both boxes automatically
+* `docker network ls` then `docker network inspect docker_default` will show both containers and their IPs among other information.
+
+Now you can configure wordpress again and write your first blogpost. Save the blogpost. Test how the "volume" stores this information for you.
+* `docker volume ls` then `docker volume inspect docker_mysql-data` will show you information about the data stored in your mysql server.
+* `sudo ls -l /var/lib/docker/volumes/docker_mysql-data/_data` is the filepath of where my data was being stored. Test this storage by shutting down then recreating the docker containers and make sure your blogpost is still there. 
+* `docker-compose down` to shut down the docker containers
+* `docker system prune -a` to clear the system
+* `docker volume ls` to see that your docker_mysql-data volume is still there
+* `docker-compose up -d` to recreate the docker containers
+
+The previously created blog post should still be on your wordpress server when it comes back up.
+
+---
+### `Bind Mounts`
+---
+First we will test how a bind mount works, then we will implement it into a docker-compose.yml file to create a containerized nginx session with a root html directory that is bound to a local directory on the docker master computer.
+* `cd ~` change directory to home directory of docker controller account on docker master box
+* `mkdir bind-mount` to create the directory we will bind to our containers
+* `cd bind-mount` to move within the directory
+* `echo $(hostname) - $(whoami) > index.html` to create a test index.html inside the directory
+
+Once the test index.html is within the bind-mount directory on the docker controller, run an instance and bind it's root html directory to this bind-mount directory.
+* `docker container run --detach --name apache1 --publish 80:80 -v $(pwd)/bind-mount:/usr/local/apache2/htdocs/ httpd` to create container
+* `docker container exec -it apache1 bash` to connect to the instance
+* `cd /usr/local/apache2/htdocs/` to move to the root html directory for the apache instance
+* `cat index.html` should show the information that was pushed to the file inside the bind-mount directory on the docker controller
+
+You can test how this works by going back to the bind-mount directory on the docker controller and running something like
+* `echo testing-bind-mount >> index.html` This should live update the index.html page being utilized by the containerized apache session.
+
+Once this works, I created this [docker-compose.yml](https://github.com/benjaminfretz98/SYS480/blob/master/480/docker/docker-compose.yml) file to launch a docker nginx container and utilize a bind-mount for its root html directory. This compose file mounts nginx to port 8080 externally, so that is how we will be able to reach it.
+
+Test by browsing to http://super4:8080 then ensure the bind-mount will live update the homepage with a simple echo on the docker controller
+* `echo test-nginx >> index.html`
+
+This is the end of Milestone 12. 
