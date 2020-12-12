@@ -6,11 +6,11 @@
 * [[SYS480 Milestone 12]]  | **Docker Networking, Containers, and Volumes**
 * [[SYS480 Milestone 11]]  | **Install Docker on ESXi and use SSHFS**
 * [[SYS480 Milestone 10]]  | **AWS/AWS-CLI and Ansible**
-* [[SYS480 Milestone 9]]   | **Ansible Automation 3 - Create AD security groups, users and randomly generate passwords**
-* [[SYS480 Milestone 8]]   | **Ansible Automation 2 - Deploy and configure AD, install software, and more**
-* [[SYS480 Milestone 7]]   | **Ansible Automation 1 - Users, networking, SSH-keys, and more**
-* [[SYS480 Milestone 6]]   | **VM PowerCLI Scripts - Cloner & Utility**
-* [[SYS480 Milestone 5]]   | **SSO for AD user in vSphere**
+* [[SYS480 Milestone 9.1]] | **Ansible Automation 3 - Create AD security groups, users and randomly generate passwords**
+* [[SYS480 Milestone 8.1]] | **Ansible Automation 2 - Deploy and configure AD, install software, and more**
+* [[SYS480 Milestone 7.1]] | **Ansible Automation 1 - Users, networking, SSH-keys, and more**
+* [[SYS480 Milestone 6.1]] | **VM PowerCLI Scripts - Cloner & Utility**
+* [[SYS480 Milestone 5.1]] | **SSO for AD user in vSphere**
 * [[SYS480 Milestone 4.5]] | **Capturing and Deploy from a FOG image** 
 * [[SYS480 Milestone 4.4]] | **Configure and Install FOG Imager**
 * [[SYS480 Milestone 4.3]] | **Deploying, Generalizing, then creating BASE-VMs with PowerCLI**
