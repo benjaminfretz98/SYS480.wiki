@@ -49,3 +49,8 @@
 ### Week 13
 ---
 ##### Milestone 11 was fun as well. We used docker and sshfs (super neat). I am glad we are using docker and I wish we had time for Kubernetes, but Docker Swarm will be super cool as well and I'm sure it will be extremely helpful to learning Kubernetes anyways. My biggist hiccup this week was with adding passwordless SSH for a second account on my Ubuntu Server 20.10. This was an issue because I was doing it through ansible, and initially I tried creating the .ssh folder to push my public key to using a user which did not have permissions to edit another user root directory. I then tried running the ansible playbook with "become: true" and it worked, but passwordless SSH would not still not work. I discovered it was because when the directory was created as root, the permissions did not allow for the account to actually read the SSH key I had placed inside the directory. I used `chown` to change the directory ownership to the proper user, then it worked! SSHFS was also super cool. 
+
+---
+### Week 14
+---
+##### This milestone we sweet. I like Docker and it seems super handy. I have used it previously but didn't fully understand how the networking worked for it so this was super helpful. I also never realized that docker-compose.yml files were just docker scripts essentially. Now that I am comfortable with the .yml file format, making docker-compose.yml files was intuitive and I understood it pretty well. I didn't run into any issues on this milestone.
