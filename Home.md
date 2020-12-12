@@ -18,7 +18,7 @@
 * [[SYS480 Milestone 4.1]] | **Deploying and Generalizing Centos image**
 * [[SYS480 Milestone 3.2]] | **vCenter**
 * [[SYS480 Milestone 3.1]] | **Active Directory**
-* [[SYS480 Milestone 1]]   | **Bare Metal Provisioning - ESXi Setup**
+* [[SYS480 Milestone 1.1]] | **Bare Metal Provisioning - ESXi Setup**
 ---
 
 ### Milestone-related Information
