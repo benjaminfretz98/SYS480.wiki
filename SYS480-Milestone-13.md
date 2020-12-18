@@ -98,4 +98,6 @@ Inspect what was just created \
 
 For me, this showed that the wordpress server was running on my swarm leader and my database server was running on one of the swarm managers. It is a sort of load-balancing for the website as a whole. The cool thing is that the wordpress server is accessible from a browser using public addresses of ANY of the members of the Swarm, not just the one that the wordpress server is actually "running" on.
 
-This is the end of Milestone 13 and the end of the class SYS480 - Advanced Topics in Systems Administration and IT Infrastructure
+---
+### This is the end of Milestone 13 and the end of the class SYS480 - Advanced Topics in Systems Administration and IT Infrastructure
+---
