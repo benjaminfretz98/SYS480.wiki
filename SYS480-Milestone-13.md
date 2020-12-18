@@ -51,7 +51,7 @@ With this working, I ran an ansible playbook called [install-docker.yml](https:/
 
 After successful ansible playbook, double check that docker and docker-compose were successfully installed \
 `ansible -i docker_swarm.txt swarm -a "docker version" ` \
-`ansible -i docker_swarm.txt swarm -a "docker-compose version" ` \
+`ansible -i docker_swarm.txt swarm -a "docker-compose version" ` 
 
 With this working properly, now we want to grab the internal IP addresses of the three instances and add them to our inventory file. We grabbed these internal addresses by running a command through ansible that curls the local hostnames of each box. The local hostnames contain a variant of the local IP address. \
 `ansible -i docker_swarm.txt swarm -m command -a "curl -s http://169.254.169.254/latest/meta-data/local-hostname" `
@@ -94,7 +94,7 @@ Then we want to create the Wordpress service \
 Inspect what was just created \
 `docker service ls` \
 `docker service ps wordpress` inspect this service and see where it is running \
-`docker service ps wordpress_db` inspect this service and see where it is running \
+`docker service ps wordpress_db` inspect this service and see where it is running 
 
 For me, this showed that the wordpress server was running on my swarm leader and my database server was running on one of the swarm managers. It is a sort of load-balancing for the website as a whole. The cool thing is that the wordpress server is accessible from a browser using public addresses of ANY of the members of the Swarm, not just the one that the wordpress server is actually "running" on.
 
