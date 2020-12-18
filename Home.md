@@ -1,5 +1,5 @@
 ---
-### **SYS480** - Advanced Topics in Networking
+### **SYS480** - Advanced Topics in Systems Administration and IT Infrastructure - Fall 2020
 ---
 ### `Milestones`
 ---
