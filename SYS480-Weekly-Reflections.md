@@ -54,3 +54,8 @@
 ### Week 14
 ---
 ##### This milestone we sweet. I like Docker and it seems super handy. I have used it previously but didn't fully understand how the networking worked for it so this was super helpful. I also never realized that docker-compose.yml files were just docker scripts essentially. Now that I am comfortable with the .yml file format, making docker-compose.yml files was intuitive and I understood it pretty well. I didn't run into any issues on this milestone.
+
+---
+### Final Week
+---
+##### Docker Swarm is really neat. I can see how it is very powerful and can essentially act as a load balancer of a sort. At this very moment it is difficult to think up other use cases for this but I'm sure there are tons that exist and I will recognize them as I come across them in the future. This was one of the coolest classes I have taken and I have really grown to like using ansible and think that scripting is not only extremely useful and cool, but also very satisfying and fun! I think I may try to go figure out Kubernetes now that I have this bit of experience with Swarm. I see a ton of job postings asking for experience with Kubernetes and Docker Swarm, so I think this would definitely be a good subject to become intimate with. Thank you for the awesome semester Devin!
