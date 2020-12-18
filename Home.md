@@ -3,6 +3,7 @@
 ---
 ### `Milestones`
 ---
+* [[SYS480 Milestone 13]]  | **Docker Swarm on AWS with Ansible, Overlay Networking, Load-Balanced Wordpress** 
 * [[SYS480 Milestone 12]]  | **Docker Networking, Containers, and Volumes**
 * [[SYS480 Milestone 11]]  | **Install Docker on ESXi and use SSHFS**
 * [[SYS480 Milestone 10]]  | **AWS/AWS-CLI and Ansible**
