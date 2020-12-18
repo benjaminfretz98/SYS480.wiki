@@ -1,7 +1,7 @@
 ---
-### **SYS480** - Advanced Topics in Systems Administration and IT Infrastructure - Fall 2020
+### `SYS480 - Advanced Topics in Systems Administration and IT Infrastructure - Fall 2020`
 ---
-### `Milestones`
+### **Milestones**
 ---
 * [[SYS480 Milestone 13]]  | **Docker Swarm on AWS with Ansible, Overlay Networking, Load-Balanced Wordpress** 
 * [[SYS480 Milestone 12]]  | **Docker Networking, Containers, and Volumes**
@@ -22,10 +22,10 @@
 * [[SYS480 Milestone 1.1]] | **Bare Metal Provisioning - ESXi Setup**
 ---
 
-### Milestone-related Information
+### **Milestone-related Information**
 * [[SYS480 Network Diagram]]
 * [[SYS480 System Inventory]]
-### Reflections and Notes
+### **Reflections and Notes**
 * [[SYS480 Weekly Reflections]]
 * [[SYS480 Tech Journal]]
 ---
